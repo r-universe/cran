@@ -76988,6 +76988,9 @@
 [submodule "weirs"]
 	path = weirs
 	url = https://github.com/cran/weirs
+[submodule "welo"]
+	path = welo
+	url = https://github.com/cran/welo
 [submodule "wesanderson"]
 	path = wesanderson
 	url = https://github.com/cran/wesanderson
