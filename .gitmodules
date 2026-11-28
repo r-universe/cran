@@ -33752,6 +33752,9 @@
 [submodule "dispeRse"]
 	path = dispeRse
 	url = https://github.com/cran/dispeRse
+[submodule "disperseR"]
+	path = disperseR
+	url = https://github.com/cran/disperseR
 [submodule "dispersionIndicators"]
 	path = dispersionIndicators
 	url = https://github.com/cran/dispersionIndicators
@@ -44861,6 +44864,9 @@
 [submodule "idendr0"]
 	path = idendr0
 	url = https://github.com/cran/idendr0
+[submodule "identifix"]
+	path = identifix
+	url = https://github.com/cran/identifix
 [submodule "ider"]
 	path = ider
 	url = https://github.com/cran/ider
