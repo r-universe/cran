@@ -3725,6 +3725,9 @@
 [submodule "CompAREdesign"]
 	path = CompAREdesign
 	url = https://github.com/cran/CompAREdesign
+[submodule "CompCausal"]
+	path = CompCausal
+	url = https://github.com/cran/CompCausal
 [submodule "CompClassMetrics"]
 	path = CompClassMetrics
 	url = https://github.com/cran/CompClassMetrics
@@ -5993,6 +5996,9 @@
 [submodule "EloSteepness"]
 	path = EloSteepness
 	url = https://github.com/cran/EloSteepness
+[submodule "EmStanS"]
+	path = EmStanS
+	url = https://github.com/cran/EmStanS
 [submodule "EmbedSOM"]
 	path = EmbedSOM
 	url = https://github.com/cran/EmbedSOM
@@ -12647,6 +12653,9 @@
 [submodule "NDPalette"]
 	path = NDPalette
 	url = https://github.com/cran/NDPalette
+[submodule "NEArender"]
+	path = NEArender
+	url = https://github.com/cran/NEArender
 [submodule "NEONiso"]
 	path = NEONiso
 	url = https://github.com/cran/NEONiso
@@ -23087,6 +23096,9 @@
 [submodule "admiral"]
 	path = admiral
 	url = https://github.com/cran/admiral
+[submodule "admiralagent"]
+	path = admiralagent
+	url = https://github.com/cran/admiralagent
 [submodule "admiraldev"]
 	path = admiraldev
 	url = https://github.com/cran/admiraldev
@@ -33371,6 +33383,9 @@
 [submodule "dga"]
 	path = dga
 	url = https://github.com/cran/dga
+[submodule "dgeecr"]
+	path = dgeecr
+	url = https://github.com/cran/dgeecr
 [submodule "dggridR"]
 	path = dggridR
 	url = https://github.com/cran/dggridR
@@ -36011,6 +36026,9 @@
 [submodule "eoffice"]
 	path = eoffice
 	url = https://github.com/cran/eoffice
+[submodule "eorscope"]
+	path = eorscope
+	url = https://github.com/cran/eorscope
 [submodule "epade"]
 	path = epade
 	url = https://github.com/cran/epade
@@ -38090,6 +38108,9 @@
 [submodule "finalsize"]
 	path = finalsize
 	url = https://github.com/cran/finalsize
+[submodule "financialinstrumentsaccounting"]
+	path = financialinstrumentsaccounting
+	url = https://github.com/cran/financialinstrumentsaccounting
 [submodule "finbif"]
 	path = finbif
 	url = https://github.com/cran/finbif
@@ -40547,6 +40568,9 @@
 [submodule "georefdatar"]
 	path = georefdatar
 	url = https://github.com/cran/georefdatar
+[submodule "georgiacivicdata"]
+	path = georgiacivicdata
+	url = https://github.com/cran/georgiacivicdata
 [submodule "georob"]
 	path = georob
 	url = https://github.com/cran/georob
@@ -45353,6 +45377,9 @@
 [submodule "inequantiles"]
 	path = inequantiles
 	url = https://github.com/cran/inequantiles
+[submodule "infectionIndex"]
+	path = infectionIndex
+	url = https://github.com/cran/infectionIndex
 [submodule "infectiousR"]
 	path = infectiousR
 	url = https://github.com/cran/infectiousR
@@ -54059,6 +54086,9 @@
 [submodule "networkR"]
 	path = networkR
 	url = https://github.com/cran/networkR
+[submodule "networkflow"]
+	path = networkflow
+	url = https://github.com/cran/networkflow
 [submodule "networkformat"]
 	path = networkformat
 	url = https://github.com/cran/networkformat
@@ -70547,6 +70577,9 @@
 [submodule "staRdom"]
 	path = staRdom
 	url = https://github.com/cran/staRdom
+[submodule "staRsom"]
+	path = staRsom
+	url = https://github.com/cran/staRsom
 [submodule "staat1cho"]
 	path = staat1cho
 	url = https://github.com/cran/staat1cho
@@ -70625,6 +70658,9 @@
 [submodule "stan4bart"]
 	path = stan4bart
 	url = https://github.com/cran/stan4bart
+[submodule "stanSPsurv"]
+	path = stanSPsurv
+	url = https://github.com/cran/stanSPsurv
 [submodule "standardize"]
 	path = standardize
 	url = https://github.com/cran/standardize
@@ -75512,6 +75548,9 @@
 [submodule "unrtf"]
 	path = unrtf
 	url = https://github.com/cran/unrtf
+[submodule "unscvetoes"]
+	path = unscvetoes
+	url = https://github.com/cran/unscvetoes
 [submodule "unstruwwel"]
 	path = unstruwwel
 	url = https://github.com/cran/unstruwwel
@@ -78158,6 +78197,9 @@
 [submodule "zumime"]
 	path = zumime
 	url = https://github.com/cran/zumime
+[submodule "zuproto"]
+	path = zuproto
+	url = https://github.com/cran/zuproto
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/cran/zutoml
