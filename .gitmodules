@@ -3512,6 +3512,9 @@
 [submodule "CliquePercolation"]
 	path = CliquePercolation
 	url = https://github.com/cran/CliquePercolation
+[submodule "ClonalIndices"]
+	path = ClonalIndices
+	url = https://github.com/cran/ClonalIndices
 [submodule "CloneSeeker"]
 	path = CloneSeeker
 	url = https://github.com/cran/CloneSeeker
@@ -24878,6 +24881,9 @@
 [submodule "awdb"]
 	path = awdb
 	url = https://github.com/cran/awdb
+[submodule "awe"]
+	path = awe
+	url = https://github.com/cran/awe
 [submodule "aweSOM"]
 	path = aweSOM
 	url = https://github.com/cran/aweSOM
@@ -65396,6 +65402,9 @@
 [submodule "rtf"]
 	path = rtf
 	url = https://github.com/cran/rtf
+[submodule "rtfqc"]
+	path = rtfqc
+	url = https://github.com/cran/rtfqc
 [submodule "rtgstat"]
 	path = rtgstat
 	url = https://github.com/cran/rtgstat
