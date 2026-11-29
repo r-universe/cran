@@ -25163,9 +25163,6 @@
 [submodule "baorista"]
 	path = baorista
 	url = https://github.com/cran/baorista
-[submodule "bapred"]
-	path = bapred
-	url = https://github.com/cran/bapred
 [submodule "barcode"]
 	path = barcode
 	url = https://github.com/cran/barcode
@@ -39551,9 +39548,6 @@
 [submodule "fuzzr"]
 	path = fuzzr
 	url = https://github.com/cran/fuzzr
-[submodule "fuzzyRankTests"]
-	path = fuzzyRankTests
-	url = https://github.com/cran/fuzzyRankTests
 [submodule "fuzzySim"]
 	path = fuzzySim
 	url = https://github.com/cran/fuzzySim
@@ -52253,9 +52247,6 @@
 [submodule "molaR"]
 	path = molaR
 	url = https://github.com/cran/molaR
-[submodule "mombf"]
-	path = mombf
-	url = https://github.com/cran/mombf
 [submodule "momentchi2"]
 	path = momentchi2
 	url = https://github.com/cran/momentchi2
