@@ -30602,6 +30602,9 @@
 [submodule "contTimeCausal"]
 	path = contTimeCausal
 	url = https://github.com/cran/contTimeCausal
+[submodule "contabilidados"]
+	path = contabilidados
+	url = https://github.com/cran/contabilidados
 [submodule "contactdata"]
 	path = contactdata
 	url = https://github.com/cran/contactdata
@@ -64949,6 +64952,9 @@
 [submodule "rpinterest"]
 	path = rpinterest
 	url = https://github.com/cran/rpinterest
+[submodule "rpisco"]
+	path = rpisco
+	url = https://github.com/cran/rpisco
 [submodule "rpivotTable"]
 	path = rpivotTable
 	url = https://github.com/cran/rpivotTable
