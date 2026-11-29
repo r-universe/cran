@@ -23381,6 +23381,9 @@
 [submodule "agrobox"]
 	path = agrobox
 	url = https://github.com/cran/agrobox
+[submodule "agroestadistica"]
+	path = agroestadistica
+	url = https://github.com/cran/agroestadistica
 [submodule "agrostab"]
 	path = agrostab
 	url = https://github.com/cran/agrostab
@@ -32357,6 +32360,9 @@
 [submodule "datadriftR"]
 	path = datadriftR
 	url = https://github.com/cran/datadriftR
+[submodule "dataexcept"]
+	path = dataexcept
+	url = https://github.com/cran/dataexcept
 [submodule "dataframeexplorer"]
 	path = dataframeexplorer
 	url = https://github.com/cran/dataframeexplorer
@@ -41483,6 +41489,9 @@
 [submodule "ggsql"]
 	path = ggsql
 	url = https://github.com/cran/ggsql
+[submodule "ggstackedsurv"]
+	path = ggstackedsurv
+	url = https://github.com/cran/ggstackedsurv
 [submodule "ggstackplot"]
 	path = ggstackplot
 	url = https://github.com/cran/ggstackplot
@@ -46385,6 +46394,9 @@
 [submodule "jds.rmd"]
 	path = jds.rmd
 	url = https://github.com/cran/jds.rmd
+[submodule "jdv"]
+	path = jdv
+	url = https://github.com/cran/jdv
 [submodule "jekylldown"]
 	path = jekylldown
 	url = https://github.com/cran/jekylldown
@@ -50462,6 +50474,9 @@
 [submodule "memery"]
 	path = memery
 	url = https://github.com/cran/memery
+[submodule "memga"]
+	path = memga
+	url = https://github.com/cran/memga
 [submodule "memgene"]
 	path = memgene
 	url = https://github.com/cran/memgene
@@ -60149,6 +60164,9 @@
 [submodule "psychds"]
 	path = psychds
 	url = https://github.com/cran/psychds
+[submodule "psychdsish"]
+	path = psychdsish
+	url = https://github.com/cran/psychdsish
 [submodule "psychmeta"]
 	path = psychmeta
 	url = https://github.com/cran/psychmeta
@@ -63386,6 +63404,9 @@
 [submodule "resde"]
 	path = resde
 	url = https://github.com/cran/resde
+[submodule "researchite"]
+	path = researchite
+	url = https://github.com/cran/researchite
 [submodule "resemble"]
 	path = resemble
 	url = https://github.com/cran/resemble
@@ -70433,6 +70454,9 @@
 [submodule "ssaBSS"]
 	path = ssaBSS
 	url = https://github.com/cran/ssaBSS
+[submodule "ssadequacy"]
+	path = ssadequacy
+	url = https://github.com/cran/ssadequacy
 [submodule "ssanv"]
 	path = ssanv
 	url = https://github.com/cran/ssanv
