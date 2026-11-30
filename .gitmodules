@@ -55478,9 +55478,6 @@
 [submodule "ohoegdm"]
 	path = ohoegdm
 	url = https://github.com/cran/ohoegdm
-[submodule "ohsome"]
-	path = ohsome
-	url = https://github.com/cran/ohsome
 [submodule "ohun"]
 	path = ohun
 	url = https://github.com/cran/ohun
@@ -71768,6 +71765,9 @@
 [submodule "surveytable"]
 	path = surveytable
 	url = https://github.com/cran/surveytable
+[submodule "surveytidy"]
+	path = surveytidy
+	url = https://github.com/cran/surveytidy
 [submodule "surveyverse"]
 	path = surveyverse
 	url = https://github.com/cran/surveyverse
