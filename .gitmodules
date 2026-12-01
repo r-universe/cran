@@ -5393,6 +5393,9 @@
 [submodule "DstarM"]
 	path = DstarM
 	url = https://github.com/cran/DstarM
+[submodule "DtD"]
+	path = DtD
+	url = https://github.com/cran/DtD
 [submodule "Dtableone"]
 	path = Dtableone
 	url = https://github.com/cran/Dtableone
@@ -18911,6 +18914,9 @@
 [submodule "SPARTAAS"]
 	path = SPARTAAS
 	url = https://github.com/cran/SPARTAAS
+[submodule "SPAS"]
+	path = SPAS
+	url = https://github.com/cran/SPAS
 [submodule "SPAtest"]
 	path = SPAtest
 	url = https://github.com/cran/SPAtest
