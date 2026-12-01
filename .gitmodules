@@ -10526,6 +10526,9 @@
 [submodule "LexFindR"]
 	path = LexFindR
 	url = https://github.com/cran/LexFindR
+[submodule "LexOPS"]
+	path = LexOPS
+	url = https://github.com/cran/LexOPS
 [submodule "LexisNexisTools"]
 	path = LexisNexisTools
 	url = https://github.com/cran/LexisNexisTools
@@ -44192,6 +44195,9 @@
 [submodule "hsem"]
 	path = hsem
 	url = https://github.com/cran/hsem
+[submodule "hsemx"]
+	path = hsemx
+	url = https://github.com/cran/hsemx
 [submodule "hset"]
 	path = hset
 	url = https://github.com/cran/hset
@@ -66965,6 +66971,9 @@
 [submodule "seewave"]
 	path = seewave
 	url = https://github.com/cran/seewave
+[submodule "seg"]
+	path = seg
+	url = https://github.com/cran/seg
 [submodule "segMGarch"]
 	path = segMGarch
 	url = https://github.com/cran/segMGarch
@@ -77120,6 +77129,9 @@
 [submodule "whatifbandit"]
 	path = whatifbandit
 	url = https://github.com/cran/whatifbandit
+[submodule "whatsnew"]
+	path = whatsnew
+	url = https://github.com/cran/whatsnew
 [submodule "whatthreewords"]
 	path = whatthreewords
 	url = https://github.com/cran/whatthreewords
