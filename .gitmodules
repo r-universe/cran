@@ -37514,6 +37514,9 @@
 [submodule "fastcluster"]
 	path = fastcluster
 	url = https://github.com/cran/fastcluster
+[submodule "fastcmprsk"]
+	path = fastcmprsk
+	url = https://github.com/cran/fastcmprsk
 [submodule "fastconley"]
 	path = fastconley
 	url = https://github.com/cran/fastconley
@@ -66341,6 +66344,9 @@
 [submodule "scISR"]
 	path = scISR
 	url = https://github.com/cran/scISR
+[submodule "scITD"]
+	path = scITD
+	url = https://github.com/cran/scITD
 [submodule "scMappR"]
 	path = scMappR
 	url = https://github.com/cran/scMappR
