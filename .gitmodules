@@ -55292,6 +55292,9 @@
 [submodule "obrasgovr"]
 	path = obrasgovr
 	url = https://github.com/cran/obrasgovr
+[submodule "obrotomierz"]
+	path = obrotomierz
+	url = https://github.com/cran/obrotomierz
 [submodule "obsSens"]
 	path = obsSens
 	url = https://github.com/cran/obsSens
@@ -70238,6 +70241,9 @@
 [submodule "spm2"]
 	path = spm2
 	url = https://github.com/cran/spm2
+[submodule "spmboost"]
+	path = spmboost
+	url = https://github.com/cran/spmboost
 [submodule "spmixW"]
 	path = spmixW
 	url = https://github.com/cran/spmixW
@@ -75023,6 +75029,9 @@
 [submodule "tsvio"]
 	path = tsvio
 	url = https://github.com/cran/tsvio
+[submodule "tsvisibility"]
+	path = tsvisibility
+	url = https://github.com/cran/tsvisibility
 [submodule "tsviz"]
 	path = tsviz
 	url = https://github.com/cran/tsviz
@@ -76568,6 +76577,9 @@
 [submodule "voluModel"]
 	path = voluModel
 	url = https://github.com/cran/voluModel
+[submodule "volumr"]
+	path = volumr
+	url = https://github.com/cran/volumr
 [submodule "voronoiTreemap"]
 	path = voronoiTreemap
 	url = https://github.com/cran/voronoiTreemap
