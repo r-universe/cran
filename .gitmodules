@@ -40778,6 +40778,9 @@
 [submodule "gg.gap"]
 	path = gg.gap
 	url = https://github.com/cran/gg.gap
+[submodule "gg.sn"]
+	path = gg.sn
+	url = https://github.com/cran/gg.sn
 [submodule "gg1d"]
 	path = gg1d
 	url = https://github.com/cran/gg1d
@@ -57713,6 +57716,9 @@
 [submodule "pez"]
 	path = pez
 	url = https://github.com/cran/pez
+[submodule "pfandbriefcalc"]
+	path = pfandbriefcalc
+	url = https://github.com/cran/pfandbriefcalc
 [submodule "pfclust"]
 	path = pfclust
 	url = https://github.com/cran/pfclust
@@ -75542,6 +75548,9 @@
 [submodule "unisensR"]
 	path = unisensR
 	url = https://github.com/cran/unisensR
+[submodule "unisono"]
+	path = unisono
+	url = https://github.com/cran/unisono
 [submodule "unitcm"]
 	path = unitcm
 	url = https://github.com/cran/unitcm
