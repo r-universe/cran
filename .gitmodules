@@ -68774,6 +68774,9 @@
 [submodule "skymodelr"]
 	path = skymodelr
 	url = https://github.com/cran/skymodelr
+[submodule "skyscapeR"]
+	path = skyscapeR
+	url = https://github.com/cran/skyscapeR
 [submodule "skytrackr"]
 	path = skytrackr
 	url = https://github.com/cran/skytrackr
