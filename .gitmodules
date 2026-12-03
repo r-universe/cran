@@ -623,6 +623,9 @@
 [submodule "AgriDataTools"]
 	path = AgriDataTools
 	url = https://github.com/cran/AgriDataTools
+[submodule "AgriDesign"]
+	path = AgriDesign
+	url = https://github.com/cran/AgriDesign
 [submodule "AgriDiversiX"]
 	path = AgriDiversiX
 	url = https://github.com/cran/AgriDiversiX
@@ -5147,6 +5150,9 @@
 [submodule "DiSSMod"]
 	path = DiSSMod
 	url = https://github.com/cran/DiSSMod
+[submodule "DiagProgMeta"]
+	path = DiagProgMeta
+	url = https://github.com/cran/DiagProgMeta
 [submodule "DiagnostySize"]
 	path = DiagnostySize
 	url = https://github.com/cran/DiagnostySize
@@ -19331,6 +19337,9 @@
 [submodule "SecretsProvider"]
 	path = SecretsProvider
 	url = https://github.com/cran/SecretsProvider
+[submodule "SeedCalc"]
+	path = SeedCalc
+	url = https://github.com/cran/SeedCalc
 [submodule "SeedImbibition"]
 	path = SeedImbibition
 	url = https://github.com/cran/SeedImbibition
