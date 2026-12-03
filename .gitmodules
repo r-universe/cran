@@ -74423,6 +74423,9 @@
 [submodule "traj"]
 	path = traj
 	url = https://github.com/cran/traj
+[submodule "trajeR"]
+	path = trajeR
+	url = https://github.com/cran/trajeR
 [submodule "trajectories"]
 	path = trajectories
 	url = https://github.com/cran/trajectories
