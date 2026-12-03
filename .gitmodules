@@ -52817,6 +52817,9 @@
 [submodule "mssearchr"]
 	path = mssearchr
 	url = https://github.com/cran/mssearchr
+[submodule "mssm"]
+	path = mssm
+	url = https://github.com/cran/mssm
 [submodule "mstATA"]
 	path = mstATA
 	url = https://github.com/cran/mstATA
