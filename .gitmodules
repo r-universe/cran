@@ -62495,6 +62495,9 @@
 [submodule "rddi"]
 	path = rddi
 	url = https://github.com/cran/rddi
+[submodule "rddinterf"]
+	path = rddinterf
+	url = https://github.com/cran/rddinterf
 [submodule "rddtools"]
 	path = rddtools
 	url = https://github.com/cran/rddtools
@@ -64046,6 +64049,9 @@
 [submodule "riskmetric"]
 	path = riskmetric
 	url = https://github.com/cran/riskmetric
+[submodule "riskpred"]
+	path = riskpred
+	url = https://github.com/cran/riskpred
 [submodule "risks"]
 	path = risks
 	url = https://github.com/cran/risks
@@ -68864,6 +68870,9 @@
 [submodule "slim"]
 	path = slim
 	url = https://github.com/cran/slim
+[submodule "slimeta"]
+	path = slimeta
+	url = https://github.com/cran/slimeta
 [submodule "slippymath"]
 	path = slippymath
 	url = https://github.com/cran/slippymath
@@ -69095,6 +69104,9 @@
 [submodule "smsets"]
 	path = smsets
 	url = https://github.com/cran/smsets
+[submodule "smsgora"]
+	path = smsgora
+	url = https://github.com/cran/smsgora
 [submodule "smsncut"]
 	path = smsncut
 	url = https://github.com/cran/smsncut
@@ -69275,6 +69287,9 @@
 [submodule "softbib"]
 	path = softbib
 	url = https://github.com/cran/softbib
+[submodule "softcats"]
+	path = softcats
+	url = https://github.com/cran/softcats
 [submodule "softwareRisk"]
 	path = softwareRisk
 	url = https://github.com/cran/softwareRisk
@@ -75791,6 +75806,9 @@
 [submodule "usmapdata"]
 	path = usmapdata
 	url = https://github.com/cran/usmapdata
+[submodule "usportsR"]
+	path = usportsR
+	url = https://github.com/cran/usportsR
 [submodule "ussherR"]
 	path = ussherR
 	url = https://github.com/cran/ussherR
@@ -76811,6 +76829,9 @@
 [submodule "warp"]
 	path = warp
 	url = https://github.com/cran/warp
+[submodule "waservix"]
+	path = waservix
+	url = https://github.com/cran/waservix
 [submodule "washdata"]
 	path = washdata
 	url = https://github.com/cran/washdata
