@@ -3233,6 +3233,9 @@
 [submodule "CausalLoopAnalytics"]
 	path = CausalLoopAnalytics
 	url = https://github.com/cran/CausalLoopAnalytics
+[submodule "CausalMBSTS"]
+	path = CausalMBSTS
+	url = https://github.com/cran/CausalMBSTS
 [submodule "CausalMetaR"]
 	path = CausalMetaR
 	url = https://github.com/cran/CausalMetaR
@@ -3974,6 +3977,9 @@
 [submodule "CopernicusDataspace"]
 	path = CopernicusDataspace
 	url = https://github.com/cran/CopernicusDataspace
+[submodule "CopernicusMarine"]
+	path = CopernicusMarine
+	url = https://github.com/cran/CopernicusMarine
 [submodule "Copula.Markov"]
 	path = Copula.Markov
 	url = https://github.com/cran/Copula.Markov
@@ -48125,6 +48131,9 @@
 [submodule "libimath"]
 	path = libimath
 	url = https://github.com/cran/libimath
+[submodule "libipldr"]
+	path = libipldr
+	url = https://github.com/cran/libipldr
 [submodule "libopenexr"]
 	path = libopenexr
 	url = https://github.com/cran/libopenexr
@@ -75782,9 +75791,6 @@
 [submodule "usmapdata"]
 	path = usmapdata
 	url = https://github.com/cran/usmapdata
-[submodule "usportsR"]
-	path = usportsR
-	url = https://github.com/cran/usportsR
 [submodule "ussherR"]
 	path = ussherR
 	url = https://github.com/cran/ussherR
