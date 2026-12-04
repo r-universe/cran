@@ -3974,9 +3974,6 @@
 [submodule "CopernicusDataspace"]
 	path = CopernicusDataspace
 	url = https://github.com/cran/CopernicusDataspace
-[submodule "CopernicusMarine"]
-	path = CopernicusMarine
-	url = https://github.com/cran/CopernicusMarine
 [submodule "Copula.Markov"]
 	path = Copula.Markov
 	url = https://github.com/cran/Copula.Markov
@@ -48128,9 +48125,6 @@
 [submodule "libimath"]
 	path = libimath
 	url = https://github.com/cran/libimath
-[submodule "libipldr"]
-	path = libipldr
-	url = https://github.com/cran/libipldr
 [submodule "libopenexr"]
 	path = libopenexr
 	url = https://github.com/cran/libopenexr
