@@ -7928,6 +7928,9 @@
 [submodule "GammaFrailtySPC"]
 	path = GammaFrailtySPC
 	url = https://github.com/cran/GammaFrailtySPC
+[submodule "GammaGammaCov"]
+	path = GammaGammaCov
+	url = https://github.com/cran/GammaGammaCov
 [submodule "Gammareg"]
 	path = Gammareg
 	url = https://github.com/cran/Gammareg
@@ -36656,6 +36659,9 @@
 [submodule "eventstudyr"]
 	path = eventstudyr
 	url = https://github.com/cran/eventstudyr
+[submodule "eventsurvey"]
+	path = eventsurvey
+	url = https://github.com/cran/eventsurvey
 [submodule "evesim"]
 	path = evesim
 	url = https://github.com/cran/evesim
@@ -49625,6 +49631,9 @@
 [submodule "maplegend"]
 	path = maplegend
 	url = https://github.com/cran/maplegend
+[submodule "maplore"]
+	path = maplore
+	url = https://github.com/cran/maplore
 [submodule "mapme.biodiversity"]
 	path = mapme.biodiversity
 	url = https://github.com/cran/mapme.biodiversity
@@ -68894,6 +68903,9 @@
 [submodule "slr"]
 	path = slr
 	url = https://github.com/cran/slr
+[submodule "sltree"]
+	path = sltree
+	url = https://github.com/cran/sltree
 [submodule "slurm"]
 	path = slurm
 	url = https://github.com/cran/slurm
@@ -70739,6 +70751,9 @@
 [submodule "stagsynth"]
 	path = stagsynth
 	url = https://github.com/cran/stagsynth
+[submodule "stamp"]
+	path = stamp
+	url = https://github.com/cran/stamp
 [submodule "stampr"]
 	path = stampr
 	url = https://github.com/cran/stampr
@@ -76061,6 +76076,9 @@
 [submodule "variationalDCM"]
 	path = variationalDCM
 	url = https://github.com/cran/variationalDCM
+[submodule "variplex"]
+	path = variplex
+	url = https://github.com/cran/variplex
 [submodule "varitas"]
 	path = varitas
 	url = https://github.com/cran/varitas
@@ -78293,6 +78311,9 @@
 [submodule "zuhtml"]
 	path = zuhtml
 	url = https://github.com/cran/zuhtml
+[submodule "zuhttp"]
+	path = zuhttp
+	url = https://github.com/cran/zuhttp
 [submodule "zujson"]
 	path = zujson
 	url = https://github.com/cran/zujson
@@ -78305,6 +78326,9 @@
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/cran/zuproto
+[submodule "zusbml"]
+	path = zusbml
+	url = https://github.com/cran/zusbml
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/cran/zutoml
