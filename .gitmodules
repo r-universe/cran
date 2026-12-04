@@ -9263,9 +9263,6 @@
 [submodule "ISAR"]
 	path = ISAR
 	url = https://github.com/cran/ISAR
-[submodule "ISCA"]
-	path = ISCA
-	url = https://github.com/cran/ISCA
 [submodule "ISCAM"]
 	path = ISCAM
 	url = https://github.com/cran/ISCAM
@@ -25613,9 +25610,6 @@
 [submodule "bcROCsurface"]
 	path = bcROCsurface
 	url = https://github.com/cran/bcROCsurface
-[submodule "bcRP"]
-	path = bcRP
-	url = https://github.com/cran/bcRP
 [submodule "bcaboot"]
 	path = bcaboot
 	url = https://github.com/cran/bcaboot
