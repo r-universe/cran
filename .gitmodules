@@ -70130,6 +70130,9 @@
 [submodule "sphunif"]
 	path = sphunif
 	url = https://github.com/cran/sphunif
+[submodule "spice"]
+	path = spice
+	url = https://github.com/cran/spice
 [submodule "spicy"]
 	path = spicy
 	url = https://github.com/cran/spicy
