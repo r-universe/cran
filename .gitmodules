@@ -14699,6 +14699,9 @@
 [submodule "PesticideLoadIndicator"]
 	path = PesticideLoadIndicator
 	url = https://github.com/cran/PesticideLoadIndicator
+[submodule "Petersen"]
+	path = Petersen
+	url = https://github.com/cran/Petersen
 [submodule "PhaseGMM"]
 	path = PhaseGMM
 	url = https://github.com/cran/PhaseGMM
@@ -60035,6 +60038,9 @@
 [submodule "proxirr"]
 	path = proxirr
 	url = https://github.com/cran/proxirr
+[submodule "proxmint"]
+	path = proxmint
+	url = https://github.com/cran/proxmint
 [submodule "proxy"]
 	path = proxy
 	url = https://github.com/cran/proxy
@@ -74162,6 +74168,9 @@
 [submodule "toastui"]
 	path = toastui
 	url = https://github.com/cran/toastui
+[submodule "tobit.mean"]
+	path = tobit.mean
+	url = https://github.com/cran/tobit.mean
 [submodule "todor"]
 	path = todor
 	url = https://github.com/cran/todor
