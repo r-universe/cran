@@ -368,6 +368,9 @@
 [submodule "ARDL"]
 	path = ARDL
 	url = https://github.com/cran/ARDL
+[submodule "ARGHelpR"]
+	path = ARGHelpR
+	url = https://github.com/cran/ARGHelpR
 [submodule "ARGOS"]
 	path = ARGOS
 	url = https://github.com/cran/ARGOS
@@ -11063,6 +11066,9 @@
 [submodule "MESS"]
 	path = MESS
 	url = https://github.com/cran/MESS
+[submodule "MEXGB"]
+	path = MEXGB
+	url = https://github.com/cran/MEXGB
 [submodule "MEclustnet"]
 	path = MEclustnet
 	url = https://github.com/cran/MEclustnet
@@ -29558,6 +29564,9 @@
 [submodule "clustTMB"]
 	path = clustTMB
 	url = https://github.com/cran/clustTMB
+[submodule "clusta"]
+	path = clusta
+	url = https://github.com/cran/clusta
 [submodule "clustcurv"]
 	path = clustcurv
 	url = https://github.com/cran/clustcurv
@@ -63047,6 +63056,9 @@
 [submodule "regclass"]
 	path = regclass
 	url = https://github.com/cran/regclass
+[submodule "regcore"]
+	path = regcore
+	url = https://github.com/cran/regcore
 [submodule "regcorr"]
 	path = regcorr
 	url = https://github.com/cran/regcorr
@@ -68795,6 +68807,9 @@
 [submodule "skmeans"]
 	path = skmeans
 	url = https://github.com/cran/skmeans
+[submodule "skmle"]
+	path = skmle
+	url = https://github.com/cran/skmle
 [submodule "skpr"]
 	path = skpr
 	url = https://github.com/cran/skpr
@@ -71390,6 +71405,9 @@
 [submodule "stringArt"]
 	path = stringArt
 	url = https://github.com/cran/stringArt
+[submodule "stringSAS"]
+	path = stringSAS
+	url = https://github.com/cran/stringSAS
 [submodule "stringdist"]
 	path = stringdist
 	url = https://github.com/cran/stringdist
@@ -77327,6 +77345,9 @@
 [submodule "windAC"]
 	path = windAC
 	url = https://github.com/cran/windAC
+[submodule "windcut"]
+	path = windcut
+	url = https://github.com/cran/windcut
 [submodule "windex"]
 	path = windex
 	url = https://github.com/cran/windex
