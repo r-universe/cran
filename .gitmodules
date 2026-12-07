@@ -52610,9 +52610,6 @@
 [submodule "mpitbR"]
 	path = mpitbR
 	url = https://github.com/cran/mpitbR
-[submodule "mplot"]
-	path = mplot
-	url = https://github.com/cran/mplot
 [submodule "mplusParallel.automation"]
 	path = mplusParallel.automation
 	url = https://github.com/cran/mplusParallel.automation
