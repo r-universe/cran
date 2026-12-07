@@ -64697,6 +64697,9 @@
 [submodule "robustvarComp"]
 	path = robustvarComp
 	url = https://github.com/cran/robustvarComp
+[submodule "robview"]
+	path = robview
+	url = https://github.com/cran/robview
 [submodule "robvis"]
 	path = robvis
 	url = https://github.com/cran/robvis
@@ -68489,6 +68492,9 @@
 [submodule "simlandr"]
 	path = simlandr
 	url = https://github.com/cran/simlandr
+[submodule "simling"]
+	path = simling
+	url = https://github.com/cran/simling
 [submodule "simmer"]
 	path = simmer
 	url = https://github.com/cran/simmer
