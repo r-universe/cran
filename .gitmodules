@@ -2714,9 +2714,6 @@
 [submodule "CIM"]
 	path = CIM
 	url = https://github.com/cran/CIM
-[submodule "CIMEHR"]
-	path = CIMEHR
-	url = https://github.com/cran/CIMEHR
 [submodule "CIMTx"]
 	path = CIMTx
 	url = https://github.com/cran/CIMTx
