@@ -5273,6 +5273,9 @@
 [submodule "DiscreteWeibull"]
 	path = DiscreteWeibull
 	url = https://github.com/cran/DiscreteWeibull
+[submodule "DisentFunSpaces"]
+	path = DisentFunSpaces
+	url = https://github.com/cran/DisentFunSpaces
 [submodule "DisimForMixed"]
 	path = DisimForMixed
 	url = https://github.com/cran/DisimForMixed
@@ -21062,6 +21065,9 @@
 [submodule "TeXCheckR"]
 	path = TeXCheckR
 	url = https://github.com/cran/TeXCheckR
+[submodule "TeachFreeSortR"]
+	path = TeachFreeSortR
+	url = https://github.com/cran/TeachFreeSortR
 [submodule "TeachHist"]
 	path = TeachHist
 	url = https://github.com/cran/TeachHist
@@ -35000,6 +35006,9 @@
 [submodule "eam"]
 	path = eam
 	url = https://github.com/cran/eam
+[submodule "eansearch"]
+	path = eansearch
+	url = https://github.com/cran/eansearch
 [submodule "earlyR"]
 	path = earlyR
 	url = https://github.com/cran/earlyR
@@ -35639,6 +35648,9 @@
 [submodule "eigenmodel"]
 	path = eigenmodel
 	url = https://github.com/cran/eigenmodel
+[submodule "eigentrail"]
+	path = eigentrail
+	url = https://github.com/cran/eigentrail
 [submodule "eikosograms"]
 	path = eikosograms
 	url = https://github.com/cran/eikosograms
@@ -35819,6 +35831,9 @@
 [submodule "emdist"]
 	path = emdist
 	url = https://github.com/cran/emdist
+[submodule "emeans"]
+	path = emeans
+	url = https://github.com/cran/emeans
 [submodule "ememax"]
 	path = ememax
 	url = https://github.com/cran/ememax
@@ -39380,6 +39395,9 @@
 [submodule "ftaproxim"]
 	path = ftaproxim
 	url = https://github.com/cran/ftaproxim
+[submodule "ftfy"]
+	path = ftfy
+	url = https://github.com/cran/ftfy
 [submodule "ftrCOOL"]
 	path = ftrCOOL
 	url = https://github.com/cran/ftrCOOL
@@ -44930,6 +44948,9 @@
 [submodule "idbr"]
 	path = idbr
 	url = https://github.com/cran/idbr
+[submodule "idcheck"]
+	path = idcheck
+	url = https://github.com/cran/idcheck
 [submodule "idcnrba"]
 	path = idcnrba
 	url = https://github.com/cran/idcnrba
@@ -45392,6 +45413,9 @@
 [submodule "india"]
 	path = india
 	url = https://github.com/cran/india
+[submodule "indiaFisheries"]
+	path = indiaFisheries
+	url = https://github.com/cran/indiaFisheries
 [submodule "indicspecies"]
 	path = indicspecies
 	url = https://github.com/cran/indicspecies
@@ -49211,6 +49235,9 @@
 [submodule "lutz"]
 	path = lutz
 	url = https://github.com/cran/lutz
+[submodule "luxR"]
+	path = luxR
+	url = https://github.com/cran/luxR
 [submodule "luz"]
 	path = luz
 	url = https://github.com/cran/luz
@@ -58157,6 +58184,9 @@
 [submodule "pid"]
 	path = pid
 	url = https://github.com/cran/pid
+[submodule "pidpos"]
+	path = pidpos
+	url = https://github.com/cran/pidpos
 [submodule "piecemaker"]
 	path = piecemaker
 	url = https://github.com/cran/piecemaker
@@ -66359,6 +66389,9 @@
 [submodule "sbmSDP"]
 	path = sbmSDP
 	url = https://github.com/cran/sbmSDP
+[submodule "sbom"]
+	path = sbom
+	url = https://github.com/cran/sbom
 [submodule "sboost"]
 	path = sboost
 	url = https://github.com/cran/sboost
@@ -67712,6 +67745,9 @@
 [submodule "shard"]
 	path = shard
 	url = https://github.com/cran/shard
+[submodule "sharedimp"]
+	path = sharedimp
+	url = https://github.com/cran/sharedimp
 [submodule "sharp"]
 	path = sharp
 	url = https://github.com/cran/sharp
@@ -71984,6 +72020,9 @@
 [submodule "susographql"]
 	path = susographql
 	url = https://github.com/cran/susographql
+[submodule "sustainas"]
+	path = sustainas
+	url = https://github.com/cran/sustainas
 [submodule "suwo"]
 	path = suwo
 	url = https://github.com/cran/suwo
@@ -73703,6 +73742,9 @@
 [submodule "tidysq"]
 	path = tidysq
 	url = https://github.com/cran/tidysq
+[submodule "tidystata"]
+	path = tidystata
+	url = https://github.com/cran/tidystata
 [submodule "tidystats"]
 	path = tidystats
 	url = https://github.com/cran/tidystats
@@ -74282,6 +74324,9 @@
 [submodule "topics"]
 	path = topics
 	url = https://github.com/cran/topics
+[submodule "topicsovertime"]
+	path = topicsovertime
+	url = https://github.com/cran/topicsovertime
 [submodule "topoDistance"]
 	path = topoDistance
 	url = https://github.com/cran/topoDistance
