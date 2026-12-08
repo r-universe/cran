@@ -2714,6 +2714,9 @@
 [submodule "CIM"]
 	path = CIM
 	url = https://github.com/cran/CIM
+[submodule "CIMEHR"]
+	path = CIMEHR
+	url = https://github.com/cran/CIMEHR
 [submodule "CIMTx"]
 	path = CIMTx
 	url = https://github.com/cran/CIMTx
@@ -26006,6 +26009,9 @@
 [submodule "biblio"]
 	path = biblio
 	url = https://github.com/cran/biblio
+[submodule "bibliolatam"]
+	path = bibliolatam
+	url = https://github.com/cran/bibliolatam
 [submodule "bibliometrix"]
 	path = bibliometrix
 	url = https://github.com/cran/bibliometrix
@@ -41942,6 +41948,9 @@
 [submodule "glmmfields"]
 	path = glmmfields
 	url = https://github.com/cran/glmmfields
+[submodule "glmmpa"]
+	path = glmmpa
+	url = https://github.com/cran/glmmpa
 [submodule "glmmrBase"]
 	path = glmmrBase
 	url = https://github.com/cran/glmmrBase
@@ -54209,6 +54218,9 @@
 [submodule "neuromplex"]
 	path = neuromplex
 	url = https://github.com/cran/neuromplex
+[submodule "neuronsDG"]
+	path = neuronsDG
+	url = https://github.com/cran/neuronsDG
 [submodule "neutralitytestr"]
 	path = neutralitytestr
 	url = https://github.com/cran/neutralitytestr
@@ -58847,6 +58859,9 @@
 [submodule "poissoned"]
 	path = poissoned
 	url = https://github.com/cran/poissoned
+[submodule "poissonexact"]
+	path = poissonexact
+	url = https://github.com/cran/poissonexact
 [submodule "poissonreg"]
 	path = poissonreg
 	url = https://github.com/cran/poissonreg
@@ -74495,6 +74510,9 @@
 [submodule "traitstrap"]
 	path = traitstrap
 	url = https://github.com/cran/traitstrap
+[submodule "traittree"]
+	path = traittree
+	url = https://github.com/cran/traittree
 [submodule "traj"]
 	path = traj
 	url = https://github.com/cran/traj
