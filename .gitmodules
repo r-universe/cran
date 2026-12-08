@@ -12038,6 +12038,9 @@
 [submodule "MetabolSSMF"]
 	path = MetabolSSMF
 	url = https://github.com/cran/MetabolSSMF
+[submodule "MetabolicSurv"]
+	path = MetabolicSurv
+	url = https://github.com/cran/MetabolicSurv
 [submodule "MetabolicSyndrome"]
 	path = MetabolicSyndrome
 	url = https://github.com/cran/MetabolicSyndrome
@@ -17699,6 +17702,9 @@
 [submodule "Rfractran"]
 	path = Rfractran
 	url = https://github.com/cran/Rfractran
+[submodule "Rfssa"]
+	path = Rfssa
+	url = https://github.com/cran/Rfssa
 [submodule "Rfuzzycoco"]
 	path = Rfuzzycoco
 	url = https://github.com/cran/Rfuzzycoco
@@ -19805,6 +19811,9 @@
 [submodule "SmoothHazard"]
 	path = SmoothHazard
 	url = https://github.com/cran/SmoothHazard
+[submodule "SmoothPLS"]
+	path = SmoothPLS
+	url = https://github.com/cran/SmoothPLS
 [submodule "SmoothWin"]
 	path = SmoothWin
 	url = https://github.com/cran/SmoothWin
@@ -25370,6 +25379,9 @@
 [submodule "bayMDS"]
 	path = bayMDS
 	url = https://github.com/cran/bayMDS
+[submodule "bayclumpr"]
+	path = bayclumpr
+	url = https://github.com/cran/bayclumpr
 [submodule "baycn"]
 	path = baycn
 	url = https://github.com/cran/baycn
@@ -27989,6 +28001,9 @@
 [submodule "cartography"]
 	path = cartography
 	url = https://github.com/cran/cartography
+[submodule "carts"]
+	path = carts
+	url = https://github.com/cran/carts
 [submodule "carwatch"]
 	path = carwatch
 	url = https://github.com/cran/carwatch
@@ -28160,6 +28175,9 @@
 [submodule "causalSLSE"]
 	path = causalSLSE
 	url = https://github.com/cran/causalSLSE
+[submodule "causalWins"]
+	path = causalWins
+	url = https://github.com/cran/causalWins
 [submodule "causaldata"]
 	path = causaldata
 	url = https://github.com/cran/causaldata
@@ -39449,6 +39467,9 @@
 [submodule "funMoDisco"]
 	path = funMoDisco
 	url = https://github.com/cran/funMoDisco
+[submodule "funModeling"]
+	path = funModeling
+	url = https://github.com/cran/funModeling
 [submodule "funStatTest"]
 	path = funStatTest
 	url = https://github.com/cran/funStatTest
@@ -40226,6 +40247,9 @@
 [submodule "gen5helper"]
 	path = gen5helper
 	url = https://github.com/cran/gen5helper
+[submodule "genBaRcode"]
+	path = genBaRcode
+	url = https://github.com/cran/genBaRcode
 [submodule "genCountR"]
 	path = genCountR
 	url = https://github.com/cran/genCountR
@@ -44306,6 +44330,9 @@
 [submodule "httk"]
 	path = httk
 	url = https://github.com/cran/httk
+[submodule "httkexamples"]
+	path = httkexamples
+	url = https://github.com/cran/httkexamples
 [submodule "httpcache"]
 	path = httpcache
 	url = https://github.com/cran/httpcache
@@ -70664,6 +70691,9 @@
 [submodule "ssmsn"]
 	path = ssmsn
 	url = https://github.com/cran/ssmsn
+[submodule "sspm"]
+	path = sspm
+	url = https://github.com/cran/sspm
 [submodule "sspse"]
 	path = sspse
 	url = https://github.com/cran/sspse
@@ -73379,6 +73409,9 @@
 [submodule "threshr"]
 	path = threshr
 	url = https://github.com/cran/threshr
+[submodule "thriftr"]
+	path = thriftr
+	url = https://github.com/cran/thriftr
 [submodule "throughyear"]
 	path = throughyear
 	url = https://github.com/cran/throughyear
