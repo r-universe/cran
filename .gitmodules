@@ -46622,6 +46622,9 @@
 [submodule "jointest"]
 	path = jointest
 	url = https://github.com/cran/jointest
+[submodule "jointjs"]
+	path = jointjs
+	url = https://github.com/cran/jointjs
 [submodule "jointseg"]
 	path = jointseg
 	url = https://github.com/cran/jointseg
@@ -71150,6 +71153,9 @@
 [submodule "stenographer"]
 	path = stenographer
 	url = https://github.com/cran/stenographer
+[submodule "stepFMR"]
+	path = stepFMR
+	url = https://github.com/cran/stepFMR
 [submodule "stepPenal"]
 	path = stepPenal
 	url = https://github.com/cran/stepPenal
