@@ -5882,9 +5882,6 @@
 [submodule "EXRQ"]
 	path = EXRQ
 	url = https://github.com/cran/EXRQ
-[submodule "EZFragility"]
-	path = EZFragility
-	url = https://github.com/cran/EZFragility
 [submodule "EZRShiny"]
 	path = EZRShiny
 	url = https://github.com/cran/EZRShiny
@@ -65072,6 +65069,9 @@
 [submodule "rpql"]
 	path = rpql
 	url = https://github.com/cran/rpql
+[submodule "rprev"]
+	path = rprev
+	url = https://github.com/cran/rprev
 [submodule "rprime"]
 	path = rprime
 	url = https://github.com/cran/rprime
