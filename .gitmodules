@@ -56855,9 +56855,6 @@
 [submodule "pam"]
 	path = pam
 	url = https://github.com/cran/pam
-[submodule "pamflow"]
-	path = pamflow
-	url = https://github.com/cran/pamflow
 [submodule "pamm"]
 	path = pamm
 	url = https://github.com/cran/pamm
