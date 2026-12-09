@@ -1286,6 +1286,9 @@
 [submodule "BIFIEsurvey"]
 	path = BIFIEsurvey
 	url = https://github.com/cran/BIFIEsurvey
+[submodule "BIGDAWG"]
+	path = BIGDAWG
+	url = https://github.com/cran/BIGDAWG
 [submodule "BIGL"]
 	path = BIGL
 	url = https://github.com/cran/BIGL
@@ -50861,6 +50864,9 @@
 [submodule "metap"]
 	path = metap
 	url = https://github.com/cran/metap
+[submodule "metapack"]
+	path = metapack
+	url = https://github.com/cran/metapack
 [submodule "metaphonebr"]
 	path = metaphonebr
 	url = https://github.com/cran/metaphonebr
