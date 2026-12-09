@@ -5297,6 +5297,9 @@
 [submodule "DistatisR"]
 	path = DistatisR
 	url = https://github.com/cran/DistatisR
+[submodule "DistrViz"]
+	path = DistrViz
+	url = https://github.com/cran/DistrViz
 [submodule "Distributacalcul"]
 	path = Distributacalcul
 	url = https://github.com/cran/Distributacalcul
@@ -8246,6 +8249,9 @@
 [submodule "GrabSVG"]
 	path = GrabSVG
 	url = https://github.com/cran/GrabSVG
+[submodule "GradBoostR"]
+	path = GradBoostR
+	url = https://github.com/cran/GradBoostR
 [submodule "GramQuad"]
 	path = GramQuad
 	url = https://github.com/cran/GramQuad
@@ -9491,6 +9497,9 @@
 [submodule "InjurySeverityScore"]
 	path = InjurySeverityScore
 	url = https://github.com/cran/InjurySeverityScore
+[submodule "InkAgro"]
+	path = InkAgro
+	url = https://github.com/cran/InkAgro
 [submodule "Inquilab"]
 	path = Inquilab
 	url = https://github.com/cran/Inquilab
@@ -13394,6 +13403,9 @@
 [submodule "OWEA"]
 	path = OWEA
 	url = https://github.com/cran/OWEA
+[submodule "OWEAdesign"]
+	path = OWEAdesign
+	url = https://github.com/cran/OWEAdesign
 [submodule "Oarray"]
 	path = Oarray
 	url = https://github.com/cran/Oarray
@@ -20612,6 +20624,9 @@
 [submodule "TAG"]
 	path = TAG
 	url = https://github.com/cran/TAG
+[submodule "TALBAS"]
+	path = TALBAS
+	url = https://github.com/cran/TALBAS
 [submodule "TAM"]
 	path = TAM
 	url = https://github.com/cran/TAM
@@ -22274,6 +22289,9 @@
 [submodule "Wcompo"]
 	path = Wcompo
 	url = https://github.com/cran/Wcompo
+[submodule "WeGrowHealthR"]
+	path = WeGrowHealthR
+	url = https://github.com/cran/WeGrowHealthR
 [submodule "WeMix"]
 	path = WeMix
 	url = https://github.com/cran/WeMix
@@ -23939,6 +23957,9 @@
 [submodule "anotherSAS7bdat"]
 	path = anotherSAS7bdat
 	url = https://github.com/cran/anotherSAS7bdat
+[submodule "anovakit"]
+	path = anovakit
+	url = https://github.com/cran/anovakit
 [submodule "anovakun"]
 	path = anovakun
 	url = https://github.com/cran/anovakun
@@ -25205,6 +25226,9 @@
 [submodule "bannerCommenter"]
 	path = bannerCommenter
 	url = https://github.com/cran/bannerCommenter
+[submodule "banrepstats"]
+	path = banrepstats
+	url = https://github.com/cran/banrepstats
 [submodule "banter"]
 	path = banter
 	url = https://github.com/cran/banter
@@ -32606,6 +32630,9 @@
 [submodule "days2lessons"]
 	path = days2lessons
 	url = https://github.com/cran/days2lessons
+[submodule "dazdiff"]
+	path = dazdiff
+	url = https://github.com/cran/dazdiff
 [submodule "db2pq"]
 	path = db2pq
 	url = https://github.com/cran/db2pq
@@ -33509,6 +33536,9 @@
 [submodule "dials"]
 	path = dials
 	url = https://github.com/cran/dials
+[submodule "dialtone"]
+	path = dialtone
+	url = https://github.com/cran/dialtone
 [submodule "diaplt"]
 	path = diaplt
 	url = https://github.com/cran/diaplt
@@ -35993,6 +36023,9 @@
 [submodule "enrichR"]
 	path = enrichR
 	url = https://github.com/cran/enrichR
+[submodule "enrichedrf"]
+	path = enrichedrf
+	url = https://github.com/cran/enrichedrf
 [submodule "enrichit"]
 	path = enrichit
 	url = https://github.com/cran/enrichit
@@ -36602,6 +36635,9 @@
 [submodule "eulerr"]
 	path = eulerr
 	url = https://github.com/cran/eulerr
+[submodule "eulob"]
+	path = eulob
+	url = https://github.com/cran/eulob
 [submodule "eunis.habitats"]
 	path = eunis.habitats
 	url = https://github.com/cran/eunis.habitats
@@ -37670,6 +37706,9 @@
 [submodule "fastreg"]
 	path = fastreg
 	url = https://github.com/cran/fastreg
+[submodule "fastrel"]
+	path = fastrel
+	url = https://github.com/cran/fastrel
 [submodule "fastrep"]
 	path = fastrep
 	url = https://github.com/cran/fastrep
@@ -38969,6 +39008,9 @@
 [submodule "forge"]
 	path = forge
 	url = https://github.com/cran/forge
+[submodule "forgeX"]
+	path = forgeX
+	url = https://github.com/cran/forgeX
 [submodule "forgts"]
 	path = forgts
 	url = https://github.com/cran/forgts
@@ -42236,6 +42278,9 @@
 [submodule "godley"]
 	path = godley
 	url = https://github.com/cran/godley
+[submodule "goedel"]
+	path = goedel
+	url = https://github.com/cran/goedel
 [submodule "goeveg"]
 	path = goeveg
 	url = https://github.com/cran/goeveg
@@ -42563,6 +42608,9 @@
 [submodule "grabsampling"]
 	path = grabsampling
 	url = https://github.com/cran/grabsampling
+[submodule "graceDR"]
+	path = graceDR
+	url = https://github.com/cran/graceDR
 [submodule "gradLasso"]
 	path = gradLasso
 	url = https://github.com/cran/gradLasso
@@ -45488,6 +45536,9 @@
 [submodule "inferference"]
 	path = inferference
 	url = https://github.com/cran/inferference
+[submodule "infernet"]
+	path = infernet
+	url = https://github.com/cran/infernet
 [submodule "inferr"]
 	path = inferr
 	url = https://github.com/cran/inferr
@@ -52421,6 +52472,9 @@
 [submodule "monochromeR"]
 	path = monochromeR
 	url = https://github.com/cran/monochromeR
+[submodule "monocombo"]
+	path = monocombo
+	url = https://github.com/cran/monocombo
 [submodule "monographaR"]
 	path = monographaR
 	url = https://github.com/cran/monographaR
@@ -53210,6 +53264,9 @@
 [submodule "multimix"]
 	path = multimix
 	url = https://github.com/cran/multimix
+[submodule "multimod"]
+	path = multimod
+	url = https://github.com/cran/multimod
 [submodule "multimode"]
 	path = multimode
 	url = https://github.com/cran/multimode
@@ -55796,6 +55853,9 @@
 [submodule "opdisDownsampling"]
 	path = opdisDownsampling
 	url = https://github.com/cran/opdisDownsampling
+[submodule "openCHAID"]
+	path = openCHAID
+	url = https://github.com/cran/openCHAID
 [submodule "openCR"]
 	path = openCR
 	url = https://github.com/cran/openCR
@@ -57758,6 +57818,9 @@
 [submodule "perufaunads004"]
 	path = perufaunads004
 	url = https://github.com/cran/perufaunads004
+[submodule "peruflora"]
+	path = peruflora
+	url = https://github.com/cran/peruflora
 [submodule "peruflorads43"]
 	path = peruflorads43
 	url = https://github.com/cran/peruflorads43
@@ -59948,6 +60011,9 @@
 [submodule "promethee123"]
 	path = promethee123
 	url = https://github.com/cran/promethee123
+[submodule "promis2eq5d"]
+	path = promis2eq5d
+	url = https://github.com/cran/promis2eq5d
 [submodule "promises"]
 	path = promises
 	url = https://github.com/cran/promises
@@ -60653,6 +60719,9 @@
 [submodule "qcc"]
 	path = qcc
 	url = https://github.com/cran/qcc
+[submodule "qccps"]
+	path = qccps
+	url = https://github.com/cran/qccps
 [submodule "qccrs"]
 	path = qccrs
 	url = https://github.com/cran/qccrs
@@ -62519,6 +62588,9 @@
 [submodule "rct3"]
 	path = rct3
 	url = https://github.com/cran/rct3
+[submodule "rcupp"]
+	path = rcupp
+	url = https://github.com/cran/rcupp
 [submodule "rcxl"]
 	path = rcxl
 	url = https://github.com/cran/rcxl
@@ -63122,6 +63194,9 @@
 [submodule "regda"]
 	path = regda
 	url = https://github.com/cran/regda
+[submodule "regdisagg"]
+	path = regdisagg
+	url = https://github.com/cran/regdisagg
 [submodule "regexSelect"]
 	path = regexSelect
 	url = https://github.com/cran/regexSelect
@@ -66944,6 +67019,9 @@
 [submodule "sdmvspecies"]
 	path = sdmvspecies
 	url = https://github.com/cran/sdmvspecies
+[submodule "sdmxlite"]
+	path = sdmxlite
+	url = https://github.com/cran/sdmxlite
 [submodule "sdprisk"]
 	path = sdprisk
 	url = https://github.com/cran/sdprisk
