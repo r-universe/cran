@@ -17537,9 +17537,6 @@
 [submodule "RegCombin"]
 	path = RegCombin
 	url = https://github.com/cran/RegCombin
-[submodule "RegDDM"]
-	path = RegDDM
-	url = https://github.com/cran/RegDDM
 [submodule "RegEnRF"]
 	path = RegEnRF
 	url = https://github.com/cran/RegEnRF
