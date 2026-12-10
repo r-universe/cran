@@ -65246,6 +65246,9 @@
 [submodule "rqualify"]
 	path = rqualify
 	url = https://github.com/cran/rqualify
+[submodule "rquasar"]
+	path = rquasar
+	url = https://github.com/cran/rquasar
 [submodule "rquery"]
 	path = rquery
 	url = https://github.com/cran/rquery
