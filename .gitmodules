@@ -26717,6 +26717,9 @@
 [submodule "blogdown"]
 	path = blogdown
 	url = https://github.com/cran/blogdown
+[submodule "bloomr"]
+	path = bloomr
+	url = https://github.com/cran/bloomr
 [submodule "blorr"]
 	path = blorr
 	url = https://github.com/cran/blorr
