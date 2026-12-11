@@ -16541,6 +16541,9 @@
 [submodule "RRTCS"]
 	path = RRTCS
 	url = https://github.com/cran/RRTCS
+[submodule "RResult"]
+	path = RResult
+	url = https://github.com/cran/RResult
 [submodule "RRgeo"]
 	path = RRgeo
 	url = https://github.com/cran/RRgeo
@@ -29474,6 +29477,9 @@
 [submodule "clusterSim"]
 	path = clusterSim
 	url = https://github.com/cran/clusterSim
+[submodule "clusterTrack"]
+	path = clusterTrack
+	url = https://github.com/cran/clusterTrack
 [submodule "clusterWebApp"]
 	path = clusterWebApp
 	url = https://github.com/cran/clusterWebApp
@@ -41429,6 +41435,9 @@
 [submodule "ggsurvfit"]
 	path = ggsurvfit
 	url = https://github.com/cran/ggsurvfit
+[submodule "ggswim"]
+	path = ggswim
+	url = https://github.com/cran/ggswim
 [submodule "ggswissmaps"]
 	path = ggswissmaps
 	url = https://github.com/cran/ggswissmaps
@@ -42557,6 +42566,9 @@
 [submodule "greeks"]
 	path = greeks
 	url = https://github.com/cran/greeks
+[submodule "greenAlgoR"]
+	path = greenAlgoR
+	url = https://github.com/cran/greenAlgoR
 [submodule "greenR"]
 	path = greenR
 	url = https://github.com/cran/greenR
@@ -53210,6 +53222,9 @@
 [submodule "mutualinf"]
 	path = mutualinf
 	url = https://github.com/cran/mutualinf
+[submodule "muxpack"]
+	path = muxpack
+	url = https://github.com/cran/muxpack
 [submodule "mvBayes"]
 	path = mvBayes
 	url = https://github.com/cran/mvBayes
@@ -67502,6 +67517,9 @@
 [submodule "shadowtext"]
 	path = shadowtext
 	url = https://github.com/cran/shadowtext
+[submodule "shadshiny"]
+	path = shadshiny
+	url = https://github.com/cran/shadshiny
 [submodule "shaman"]
 	path = shaman
 	url = https://github.com/cran/shaman
@@ -78188,6 +78206,9 @@
 [submodule "zuhttp"]
 	path = zuhttp
 	url = https://github.com/cran/zuhttp
+[submodule "zuid"]
+	path = zuid
+	url = https://github.com/cran/zuid
 [submodule "zujson"]
 	path = zujson
 	url = https://github.com/cran/zujson
