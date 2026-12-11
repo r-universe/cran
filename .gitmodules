@@ -18719,6 +18719,9 @@
 [submodule "SMOARIMA"]
 	path = SMOARIMA
 	url = https://github.com/cran/SMOARIMA
+[submodule "SMORE"]
+	path = SMORE
+	url = https://github.com/cran/SMORE
 [submodule "SMOTEWB"]
 	path = SMOTEWB
 	url = https://github.com/cran/SMOTEWB
@@ -45086,6 +45089,9 @@
 [submodule "imgrec"]
 	path = imgrec
 	url = https://github.com/cran/imgrec
+[submodule "imisr"]
+	path = imisr
+	url = https://github.com/cran/imisr
 [submodule "iml"]
 	path = iml
 	url = https://github.com/cran/iml
@@ -45674,6 +45680,9 @@
 [submodule "intrinsicKappa"]
 	path = intrinsicKappa
 	url = https://github.com/cran/intrinsicKappa
+[submodule "introTree"]
+	path = introTree
+	url = https://github.com/cran/introTree
 [submodule "intrval"]
 	path = intrval
 	url = https://github.com/cran/intrval
