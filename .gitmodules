@@ -11582,6 +11582,9 @@
 [submodule "MTE"]
 	path = MTE
 	url = https://github.com/cran/MTE
+[submodule "MTIT"]
+	path = MTIT
+	url = https://github.com/cran/MTIT
 [submodule "MTLR"]
 	path = MTLR
 	url = https://github.com/cran/MTLR
@@ -39767,6 +39770,9 @@
 [submodule "gapclosing"]
 	path = gapclosing
 	url = https://github.com/cran/gapclosing
+[submodule "gapfill"]
+	path = gapfill
+	url = https://github.com/cran/gapfill
 [submodule "gapmap"]
 	path = gapmap
 	url = https://github.com/cran/gapmap
@@ -47141,6 +47147,9 @@
 [submodule "komaletter"]
 	path = komaletter
 	url = https://github.com/cran/komaletter
+[submodule "komparedf"]
+	path = komparedf
+	url = https://github.com/cran/komparedf
 [submodule "konfound"]
 	path = konfound
 	url = https://github.com/cran/konfound
@@ -50324,6 +50333,9 @@
 [submodule "mediationsens"]
 	path = mediationsens
 	url = https://github.com/cran/mediationsens
+[submodule "mediawall"]
+	path = mediawall
+	url = https://github.com/cran/mediawall
 [submodule "medicalcoder"]
 	path = medicalcoder
 	url = https://github.com/cran/medicalcoder
@@ -55574,6 +55586,9 @@
 [submodule "onsvtables"]
 	path = onsvtables
 	url = https://github.com/cran/onsvtables
+[submodule "ontlr"]
+	path = ontlr
+	url = https://github.com/cran/ontlr
 [submodule "ontoFAST"]
 	path = ontoFAST
 	url = https://github.com/cran/ontoFAST
@@ -70052,6 +70067,9 @@
 [submodule "spikeSlabGAM"]
 	path = spikeSlabGAM
 	url = https://github.com/cran/spikeSlabGAM
+[submodule "spikedGLHT"]
+	path = spikedGLHT
+	url = https://github.com/cran/spikedGLHT
 [submodule "spikes"]
 	path = spikes
 	url = https://github.com/cran/spikes
