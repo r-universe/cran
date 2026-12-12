@@ -47543,9 +47543,6 @@
 [submodule "later"]
 	path = later
 	url = https://github.com/cran/later
-[submodule "later2"]
-	path = later2
-	url = https://github.com/cran/later2
 [submodule "latex2exp"]
 	path = latex2exp
 	url = https://github.com/cran/latex2exp
