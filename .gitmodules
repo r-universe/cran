@@ -44303,6 +44303,9 @@
 [submodule "httk"]
 	path = httk
 	url = https://github.com/cran/httk
+[submodule "httkexamples"]
+	path = httkexamples
+	url = https://github.com/cran/httkexamples
 [submodule "httpcache"]
 	path = httpcache
 	url = https://github.com/cran/httpcache
@@ -60515,6 +60518,9 @@
 [submodule "pycnogrid"]
 	path = pycnogrid
 	url = https://github.com/cran/pycnogrid
+[submodule "pye"]
+	path = pye
+	url = https://github.com/cran/pye
 [submodule "pyinit"]
 	path = pyinit
 	url = https://github.com/cran/pyinit
