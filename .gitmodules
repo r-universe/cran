@@ -2486,6 +2486,9 @@
 [submodule "CAbiplot"]
 	path = CAbiplot
 	url = https://github.com/cran/CAbiplot
+[submodule "CAfA"]
+	path = CAfA
+	url = https://github.com/cran/CAfA
 [submodule "CAinterprTools"]
 	path = CAinterprTools
 	url = https://github.com/cran/CAinterprTools
@@ -9125,6 +9128,9 @@
 [submodule "IMmailgun"]
 	path = IMmailgun
 	url = https://github.com/cran/IMmailgun
+[submodule "INARGPcens"]
+	path = INARGPcens
+	url = https://github.com/cran/INARGPcens
 [submodule "INCVCommunityDetection"]
 	path = INCVCommunityDetection
 	url = https://github.com/cran/INCVCommunityDetection
@@ -15617,6 +15623,9 @@
 [submodule "RBBR"]
 	path = RBBR
 	url = https://github.com/cran/RBBR
+[submodule "RBBayes"]
+	path = RBBayes
+	url = https://github.com/cran/RBBayes
 [submodule "RBE3"]
 	path = RBE3
 	url = https://github.com/cran/RBE3
@@ -18368,6 +18377,9 @@
 [submodule "SCOUTer"]
 	path = SCOUTer
 	url = https://github.com/cran/SCOUTer
+[submodule "SCPRT"]
+	path = SCPRT
+	url = https://github.com/cran/SCPRT
 [submodule "SChangeBlock"]
 	path = SChangeBlock
 	url = https://github.com/cran/SChangeBlock
@@ -19247,6 +19259,9 @@
 [submodule "SeBR"]
 	path = SeBR
 	url = https://github.com/cran/SeBR
+[submodule "SeMiLLa"]
+	path = SeMiLLa
+	url = https://github.com/cran/SeMiLLa
 [submodule "SeaGraphs"]
 	path = SeaGraphs
 	url = https://github.com/cran/SeaGraphs
@@ -22940,6 +22955,9 @@
 [submodule "additivityTests"]
 	path = additivityTests
 	url = https://github.com/cran/additivityTests
+[submodule "addr"]
+	path = addr
+	url = https://github.com/cran/addr
 [submodule "addreg"]
 	path = addreg
 	url = https://github.com/cran/addreg
@@ -23150,6 +23168,9 @@
 [submodule "aedseo"]
 	path = aedseo
 	url = https://github.com/cran/aedseo
+[submodule "aeflab"]
+	path = aeflab
+	url = https://github.com/cran/aeflab
 [submodule "aelab"]
 	path = aelab
 	url = https://github.com/cran/aelab
@@ -24017,6 +24038,9 @@
 [submodule "appac"]
 	path = appac
 	url = https://github.com/cran/appac
+[submodule "appauth"]
+	path = appauth
+	url = https://github.com/cran/appauth
 [submodule "appeears"]
 	path = appeears
 	url = https://github.com/cran/appeears
@@ -29318,6 +29342,9 @@
 [submodule "clinPK"]
 	path = clinPK
 	url = https://github.com/cran/clinPK
+[submodule "clinRval"]
+	path = clinRval
+	url = https://github.com/cran/clinRval
 [submodule "clinTrialData"]
 	path = clinTrialData
 	url = https://github.com/cran/clinTrialData
@@ -29693,6 +29720,9 @@
 [submodule "cnmap"]
 	path = cnmap
 	url = https://github.com/cran/cnmap
+[submodule "cnmarket"]
+	path = cnmarket
+	url = https://github.com/cran/cnmarket
 [submodule "cnum"]
 	path = cnum
 	url = https://github.com/cran/cnum
@@ -31421,6 +31451,9 @@
 [submodule "crochet"]
 	path = crochet
 	url = https://github.com/cran/crochet
+[submodule "croissant"]
+	path = croissant
+	url = https://github.com/cran/croissant
 [submodule "cromwellDashboard"]
 	path = cromwellDashboard
 	url = https://github.com/cran/cromwellDashboard
@@ -34331,12 +34364,18 @@
 [submodule "drcSeedGerm"]
 	path = drcSeedGerm
 	url = https://github.com/cran/drcSeedGerm
+[submodule "drcTMB"]
+	path = drcTMB
+	url = https://github.com/cran/drcTMB
 [submodule "drcarlate"]
 	path = drcarlate
 	url = https://github.com/cran/drcarlate
 [submodule "drclust"]
 	path = drclust
 	url = https://github.com/cran/drclust
+[submodule "drcmd"]
+	path = drcmd
+	url = https://github.com/cran/drcmd
 [submodule "drcte"]
 	path = drcte
 	url = https://github.com/cran/drcte
@@ -36719,6 +36758,9 @@
 [submodule "exactextractr"]
 	path = exactextractr
 	url = https://github.com/cran/exactextractr
+[submodule "exactr"]
+	path = exactr
+	url = https://github.com/cran/exactr
 [submodule "exametrika"]
 	path = exametrika
 	url = https://github.com/cran/exametrika
@@ -43295,6 +43337,9 @@
 [submodule "harmony"]
 	path = harmony
 	url = https://github.com/cran/harmony
+[submodule "harmonydata"]
+	path = harmonydata
+	url = https://github.com/cran/harmonydata
 [submodule "harness"]
 	path = harness
 	url = https://github.com/cran/harness
@@ -43877,6 +43922,9 @@
 [submodule "hightR"]
 	path = hightR
 	url = https://github.com/cran/hightR
+[submodule "highway"]
+	path = highway
+	url = https://github.com/cran/highway
 [submodule "higrad"]
 	path = higrad
 	url = https://github.com/cran/higrad
@@ -45173,6 +45221,9 @@
 [submodule "immunogenetr"]
 	path = immunogenetr
 	url = https://github.com/cran/immunogenetr
+[submodule "immunread"]
+	path = immunread
+	url = https://github.com/cran/immunread
 [submodule "imp4p"]
 	path = imp4p
 	url = https://github.com/cran/imp4p
@@ -54977,6 +55028,9 @@
 [submodule "npi"]
 	path = npi
 	url = https://github.com/cran/npi
+[submodule "npistat"]
+	path = npistat
+	url = https://github.com/cran/npistat
 [submodule "npiv"]
 	path = npiv
 	url = https://github.com/cran/npiv
@@ -65864,6 +65918,9 @@
 [submodule "sRNAGenetic"]
 	path = sRNAGenetic
 	url = https://github.com/cran/sRNAGenetic
+[submodule "sRQA"]
+	path = sRQA
+	url = https://github.com/cran/sRQA
 [submodule "sRdpData"]
 	path = sRdpData
 	url = https://github.com/cran/sRdpData
@@ -68837,6 +68894,9 @@
 [submodule "slasso"]
 	path = slasso
 	url = https://github.com/cran/slasso
+[submodule "slate"]
+	path = slate
+	url = https://github.com/cran/slate
 [submodule "slca"]
 	path = slca
 	url = https://github.com/cran/slca
@@ -69836,6 +69896,9 @@
 [submodule "spatialkit"]
 	path = spatialkit
 	url = https://github.com/cran/spatialkit
+[submodule "spatialmllab"]
+	path = spatialmllab
+	url = https://github.com/cran/spatialmllab
 [submodule "spatialprobit"]
 	path = spatialprobit
 	url = https://github.com/cran/spatialprobit
@@ -75539,6 +75602,9 @@
 [submodule "uncorbets"]
 	path = uncorbets
 	url = https://github.com/cran/uncorbets
+[submodule "uncovr"]
+	path = uncovr
+	url = https://github.com/cran/uncovr
 [submodule "underdisp"]
 	path = underdisp
 	url = https://github.com/cran/underdisp
@@ -75749,6 +75815,9 @@
 [submodule "ura"]
 	path = ura
 	url = https://github.com/cran/ura
+[submodule "urbanmorph"]
+	path = urbanmorph
+	url = https://github.com/cran/urbanmorph
 [submodule "urbin"]
 	path = urbin
 	url = https://github.com/cran/urbin
