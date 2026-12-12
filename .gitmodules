@@ -28640,6 +28640,9 @@
 [submodule "cheatsheet"]
 	path = cheatsheet
 	url = https://github.com/cran/cheatsheet
+[submodule "chebpol"]
+	path = chebpol
+	url = https://github.com/cran/chebpol
 [submodule "checkCLI"]
 	path = checkCLI
 	url = https://github.com/cran/checkCLI
@@ -36383,6 +36386,9 @@
 [submodule "estbanr"]
 	path = estbanr
 	url = https://github.com/cran/estbanr
+[submodule "esteva"]
+	path = esteva
+	url = https://github.com/cran/esteva
 [submodule "estimability"]
 	path = estimability
 	url = https://github.com/cran/estimability
@@ -38834,6 +38840,9 @@
 [submodule "form.model"]
 	path = form.model
 	url = https://github.com/cran/form.model
+[submodule "form.references"]
+	path = form.references
+	url = https://github.com/cran/form.references
 [submodule "formatBibtex"]
 	path = formatBibtex
 	url = https://github.com/cran/formatBibtex
@@ -43298,9 +43307,6 @@
 [submodule "hbamr"]
 	path = hbamr
 	url = https://github.com/cran/hbamr
-[submodule "hbbr"]
-	path = hbbr
-	url = https://github.com/cran/hbbr
 [submodule "hbim"]
 	path = hbim
 	url = https://github.com/cran/hbim
