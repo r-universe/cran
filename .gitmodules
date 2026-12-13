@@ -14231,6 +14231,9 @@
 [submodule "PRIMEplus"]
 	path = PRIMEplus
 	url = https://github.com/cran/PRIMEplus
+[submodule "PRINCIPLED"]
+	path = PRINCIPLED
+	url = https://github.com/cran/PRINCIPLED
 [submodule "PRISM.forecast"]
 	path = PRISM.forecast
 	url = https://github.com/cran/PRISM.forecast
@@ -33338,6 +33341,9 @@
 [submodule "dfidx"]
 	path = dfidx
 	url = https://github.com/cran/dfidx
+[submodule "dflimit"]
+	path = dflimit
+	url = https://github.com/cran/dflimit
 [submodule "dfmirroR"]
 	path = dfmirroR
 	url = https://github.com/cran/dfmirroR
