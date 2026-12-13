@@ -37310,6 +37310,9 @@
 [submodule "fairsubset"]
 	path = fairsubset
 	url = https://github.com/cran/fairsubset
+[submodule "faissR"]
+	path = faissR
+	url = https://github.com/cran/faissR
 [submodule "fake"]
 	path = fake
 	url = https://github.com/cran/fake
@@ -37646,6 +37649,9 @@
 [submodule "fat2Lpoly"]
 	path = fat2Lpoly
 	url = https://github.com/cran/fat2Lpoly
+[submodule "fathom"]
+	path = fathom
+	url = https://github.com/cran/fathom
 [submodule "faunabr"]
 	path = faunabr
 	url = https://github.com/cran/faunabr
@@ -38012,6 +38018,9 @@
 [submodule "fgui"]
 	path = fgui
 	url = https://github.com/cran/fgui
+[submodule "fhir.resourcer"]
+	path = fhir.resourcer
+	url = https://github.com/cran/fhir.resourcer
 [submodule "fhircrackr"]
 	path = fhircrackr
 	url = https://github.com/cran/fhircrackr
@@ -61130,6 +61139,9 @@
 [submodule "quickmatch"]
 	path = quickmatch
 	url = https://github.com/cran/quickmatch
+[submodule "quickped"]
+	path = quickped
+	url = https://github.com/cran/quickped
 [submodule "quickpsy"]
 	path = quickpsy
 	url = https://github.com/cran/quickpsy
@@ -72056,6 +72068,9 @@
 [submodule "svars"]
 	path = svars
 	url = https://github.com/cran/svars
+[submodule "svcGEV"]
+	path = svcGEV
+	url = https://github.com/cran/svcGEV
 [submodule "svd"]
 	path = svd
 	url = https://github.com/cran/svd
