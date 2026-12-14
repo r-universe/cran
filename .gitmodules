@@ -23414,6 +23414,9 @@
 [submodule "aimsir17"]
 	path = aimsir17
 	url = https://github.com/cran/aimsir17
+[submodule "aindpackin"]
+	path = aindpackin
+	url = https://github.com/cran/aindpackin
 [submodule "aion"]
 	path = aion
 	url = https://github.com/cran/aion
@@ -38795,6 +38798,9 @@
 [submodule "fontquiver"]
 	path = fontquiver
 	url = https://github.com/cran/fontquiver
+[submodule "foodcalsearches"]
+	path = foodcalsearches
+	url = https://github.com/cran/foodcalsearches
 [submodule "foodquotient"]
 	path = foodquotient
 	url = https://github.com/cran/foodquotient
@@ -42056,6 +42062,9 @@
 [submodule "glow"]
 	path = glow
 	url = https://github.com/cran/glow
+[submodule "glp1searches"]
+	path = glp1searches
+	url = https://github.com/cran/glp1searches
 [submodule "glpsol"]
 	path = glpsol
 	url = https://github.com/cran/glpsol
@@ -53966,6 +53975,9 @@
 [submodule "nemBM"]
 	path = nemBM
 	url = https://github.com/cran/nemBM
+[submodule "nemmo"]
+	path = nemmo
+	url = https://github.com/cran/nemmo
 [submodule "nemoR"]
 	path = nemoR
 	url = https://github.com/cran/nemoR
@@ -63437,6 +63449,9 @@
 [submodule "representr"]
 	path = representr
 	url = https://github.com/cran/representr
+[submodule "represolve"]
+	path = represolve
+	url = https://github.com/cran/represolve
 [submodule "represtools"]
 	path = represtools
 	url = https://github.com/cran/represtools
@@ -67790,6 +67805,9 @@
 [submodule "shazam"]
 	path = shazam
 	url = https://github.com/cran/shazam
+[submodule "sheepdog"]
+	path = sheepdog
+	url = https://github.com/cran/sheepdog
 [submodule "shellgame"]
 	path = shellgame
 	url = https://github.com/cran/shellgame
@@ -68900,6 +68918,9 @@
 [submodule "skymodelr"]
 	path = skymodelr
 	url = https://github.com/cran/skymodelr
+[submodule "skynet"]
+	path = skynet
+	url = https://github.com/cran/skynet
 [submodule "skyscapeR"]
 	path = skyscapeR
 	url = https://github.com/cran/skyscapeR
@@ -72092,6 +72113,9 @@
 [submodule "svd"]
 	path = svd
 	url = https://github.com/cran/svd
+[submodule "svdpp"]
+	path = svdpp
+	url = https://github.com/cran/svdpp
 [submodule "svenssonm"]
 	path = svenssonm
 	url = https://github.com/cran/svenssonm
@@ -75476,6 +75500,9 @@
 [submodule "types"]
 	path = types
 	url = https://github.com/cran/types
+[submodule "typesafer"]
+	path = typesafer
+	url = https://github.com/cran/typesafer
 [submodule "typetracer"]
 	path = typetracer
 	url = https://github.com/cran/typetracer
