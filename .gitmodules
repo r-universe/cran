@@ -20873,6 +20873,9 @@
 [submodule "TSVC"]
 	path = TSVC
 	url = https://github.com/cran/TSVC
+[submodule "TSclust"]
+	path = TSclust
+	url = https://github.com/cran/TSclust
 [submodule "TSdeeplearning"]
 	path = TSdeeplearning
 	url = https://github.com/cran/TSdeeplearning
@@ -28919,6 +28922,9 @@
 [submodule "chromseq"]
 	path = chromseq
 	url = https://github.com/cran/chromseq
+[submodule "chromy"]
+	path = chromy
+	url = https://github.com/cran/chromy
 [submodule "chron"]
 	path = chron
 	url = https://github.com/cran/chron
@@ -32360,6 +32366,9 @@
 [submodule "datamods"]
 	path = datamods
 	url = https://github.com/cran/datamods
+[submodule "datamonger"]
+	path = datamonger
+	url = https://github.com/cran/datamonger
 [submodule "datamuseum"]
 	path = datamuseum
 	url = https://github.com/cran/datamuseum
@@ -57452,6 +57461,9 @@
 [submodule "peRiodiCS"]
 	path = peRiodiCS
 	url = https://github.com/cran/peRiodiCS
+[submodule "peabiru"]
+	path = peabiru
+	url = https://github.com/cran/peabiru
 [submodule "peacesciencer"]
 	path = peacesciencer
 	url = https://github.com/cran/peacesciencer
@@ -75140,6 +75152,9 @@
 [submodule "tsnet"]
 	path = tsnet
 	url = https://github.com/cran/tsnet
+[submodule "tsorder"]
+	path = tsorder
+	url = https://github.com/cran/tsorder
 [submodule "tsoutliers"]
 	path = tsoutliers
 	url = https://github.com/cran/tsoutliers
