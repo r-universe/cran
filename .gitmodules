@@ -74588,9 +74588,6 @@
 [submodule "tradestatistics"]
 	path = tradestatistics
 	url = https://github.com/cran/tradestatistics
-[submodule "trafficCAR"]
-	path = trafficCAR
-	url = https://github.com/cran/trafficCAR
 [submodule "trainR"]
 	path = trainR
 	url = https://github.com/cran/trainR
