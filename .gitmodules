@@ -8795,6 +8795,9 @@
 [submodule "HotellingEllipse"]
 	path = HotellingEllipse
 	url = https://github.com/cran/HotellingEllipse
+[submodule "Hozo"]
+	path = Hozo
+	url = https://github.com/cran/Hozo
 [submodule "HuraultMisc"]
 	path = HuraultMisc
 	url = https://github.com/cran/HuraultMisc
@@ -11516,6 +11519,9 @@
 [submodule "MRmediation"]
 	path = MRmediation
 	url = https://github.com/cran/MRmediation
+[submodule "MSARM"]
+	path = MSARM
+	url = https://github.com/cran/MSARM
 [submodule "MSBStatsData"]
 	path = MSBStatsData
 	url = https://github.com/cran/MSBStatsData
@@ -18263,6 +18269,9 @@
 [submodule "SASdates"]
 	path = SASdates
 	url = https://github.com/cran/SASdates
+[submodule "SAShiny"]
+	path = SAShiny
+	url = https://github.com/cran/SAShiny
 [submodule "SASmarkdown"]
 	path = SASmarkdown
 	url = https://github.com/cran/SASmarkdown
@@ -26756,6 +26765,9 @@
 [submodule "boa"]
 	path = boa
 	url = https://github.com/cran/boa
+[submodule "bocel"]
+	path = bocel
+	url = https://github.com/cran/bocel
 [submodule "bodenmiller"]
 	path = bodenmiller
 	url = https://github.com/cran/bodenmiller
@@ -62495,6 +62507,9 @@
 [submodule "rcoins"]
 	path = rcoins
 	url = https://github.com/cran/rcoins
+[submodule "rcolapi"]
+	path = rcolapi
+	url = https://github.com/cran/rcolapi
 [submodule "rcollectadhd"]
 	path = rcollectadhd
 	url = https://github.com/cran/rcollectadhd
@@ -65588,6 +65603,9 @@
 [submodule "rtgstat"]
 	path = rtgstat
 	url = https://github.com/cran/rtgstat
+[submodule "rthologs"]
+	path = rthologs
+	url = https://github.com/cran/rthologs
 [submodule "rticles"]
 	path = rticles
 	url = https://github.com/cran/rticles
@@ -70643,6 +70661,9 @@
 [submodule "srt"]
 	path = srt
 	url = https://github.com/cran/srt
+[submodule "srtcleanerfr"]
+	path = srtcleanerfr
+	url = https://github.com/cran/srtcleanerfr
 [submodule "srvyr"]
 	path = srvyr
 	url = https://github.com/cran/srvyr
