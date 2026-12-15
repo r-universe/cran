@@ -767,6 +767,9 @@
 [submodule "AnnotationBustR"]
 	path = AnnotationBustR
 	url = https://github.com/cran/AnnotationBustR
+[submodule "AnnuityRIR"]
+	path = AnnuityRIR
+	url = https://github.com/cran/AnnuityRIR
 [submodule "AnomalyScore"]
 	path = AnomalyScore
 	url = https://github.com/cran/AnomalyScore
@@ -39452,6 +39455,9 @@
 [submodule "funModeling"]
 	path = funModeling
 	url = https://github.com/cran/funModeling
+[submodule "funRecover"]
+	path = funRecover
+	url = https://github.com/cran/funRecover
 [submodule "funStatTest"]
 	path = funStatTest
 	url = https://github.com/cran/funStatTest
@@ -44573,6 +44579,9 @@
 [submodule "hypertext"]
 	path = hypertext
 	url = https://github.com/cran/hypertext
+[submodule "hyperutils"]
+	path = hyperutils
+	url = https://github.com/cran/hyperutils
 [submodule "hypervolume"]
 	path = hypervolume
 	url = https://github.com/cran/hypervolume
@@ -47534,6 +47543,9 @@
 [submodule "lagged"]
 	path = lagged
 	url = https://github.com/cran/lagged
+[submodule "lagprotest"]
+	path = lagprotest
+	url = https://github.com/cran/lagprotest
 [submodule "lagsarlmtree"]
 	path = lagsarlmtree
 	url = https://github.com/cran/lagsarlmtree
