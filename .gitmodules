@@ -59606,6 +59606,9 @@
 [submodule "prefeR"]
 	path = prefeR
 	url = https://github.com/cran/prefeR
+[submodule "preference"]
+	path = preference
+	url = https://github.com/cran/preference
 [submodule "prefio"]
 	path = prefio
 	url = https://github.com/cran/prefio
@@ -67118,6 +67121,9 @@
 [submodule "see"]
 	path = see
 	url = https://github.com/cran/see
+[submodule "seeclickfixr"]
+	path = seeclickfixr
+	url = https://github.com/cran/seeclickfixr
 [submodule "seecolor"]
 	path = seecolor
 	url = https://github.com/cran/seecolor
