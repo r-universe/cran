@@ -8141,6 +8141,9 @@
 [submodule "Gini"]
 	path = Gini
 	url = https://github.com/cran/Gini
+[submodule "GiniDecompLY"]
+	path = GiniDecompLY
+	url = https://github.com/cran/GiniDecompLY
 [submodule "GiniDistance"]
 	path = GiniDistance
 	url = https://github.com/cran/GiniDistance
