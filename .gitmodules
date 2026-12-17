@@ -10118,6 +10118,9 @@
 [submodule "LEGIT"]
 	path = LEGIT
 	url = https://github.com/cran/LEGIT
+[submodule "LEWIS"]
+	path = LEWIS
+	url = https://github.com/cran/LEWIS
 [submodule "LEdecomp"]
 	path = LEdecomp
 	url = https://github.com/cran/LEdecomp
@@ -23600,6 +23603,9 @@
 [submodule "allomr"]
 	path = allomr
 	url = https://github.com/cran/allomr
+[submodule "allostaticR"]
+	path = allostaticR
+	url = https://github.com/cran/allostaticR
 [submodule "alluvial"]
 	path = alluvial
 	url = https://github.com/cran/alluvial
@@ -33188,6 +33194,9 @@
 [submodule "depthTools"]
 	path = depthTools
 	url = https://github.com/cran/depthTools
+[submodule "derank"]
+	path = derank
+	url = https://github.com/cran/derank
 [submodule "deriva"]
 	path = deriva
 	url = https://github.com/cran/deriva
@@ -44132,6 +44141,9 @@
 [submodule "hockeystick"]
 	path = hockeystick
 	url = https://github.com/cran/hockeystick
+[submodule "hodgerank"]
+	path = hodgerank
+	url = https://github.com/cran/hodgerank
 [submodule "holi"]
 	path = holi
 	url = https://github.com/cran/holi
