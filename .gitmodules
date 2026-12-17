@@ -13370,6 +13370,9 @@
 [submodule "Observation"]
 	path = Observation
 	url = https://github.com/cran/Observation
+[submodule "OccurrenceCleaner"]
+	path = OccurrenceCleaner
+	url = https://github.com/cran/OccurrenceCleaner
 [submodule "OceanTracer"]
 	path = OceanTracer
 	url = https://github.com/cran/OceanTracer
@@ -51902,6 +51905,9 @@
 [submodule "mlr3cluster"]
 	path = mlr3cluster
 	url = https://github.com/cran/mlr3cluster
+[submodule "mlr3cmprsk"]
+	path = mlr3cmprsk
+	url = https://github.com/cran/mlr3cmprsk
 [submodule "mlr3data"]
 	path = mlr3data
 	url = https://github.com/cran/mlr3data
@@ -72710,6 +72716,18 @@
 [submodule "tanaka"]
 	path = tanaka
 	url = https://github.com/cran/tanaka
+[submodule "tandemlogbook"]
+	path = tandemlogbook
+	url = https://github.com/cran/tandemlogbook
+[submodule "tandemparity"]
+	path = tandemparity
+	url = https://github.com/cran/tandemparity
+[submodule "tandempdv"]
+	path = tandempdv
+	url = https://github.com/cran/tandempdv
+[submodule "tandemverse"]
+	path = tandemverse
+	url = https://github.com/cran/tandemverse
 [submodule "tangram"]
 	path = tangram
 	url = https://github.com/cran/tangram
