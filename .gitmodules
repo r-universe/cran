@@ -5942,9 +5942,6 @@
 [submodule "EconAndProdEfficiency"]
 	path = EconAndProdEfficiency
 	url = https://github.com/cran/EconAndProdEfficiency
-[submodule "EconCausal"]
-	path = EconCausal
-	url = https://github.com/cran/EconCausal
 [submodule "EconEvalR"]
 	path = EconEvalR
 	url = https://github.com/cran/EconEvalR
@@ -17411,9 +17408,6 @@
 [submodule "Rearrangement"]
 	path = Rearrangement
 	url = https://github.com/cran/Rearrangement
-[submodule "RecAssoRules"]
-	path = RecAssoRules
-	url = https://github.com/cran/RecAssoRules
 [submodule "Recocrop"]
 	path = Recocrop
 	url = https://github.com/cran/Recocrop
