@@ -9059,6 +9059,9 @@
 [submodule "IFMCDM"]
 	path = IFMCDM
 	url = https://github.com/cran/IFMCDM
+[submodule "IFRF"]
+	path = IFRF
+	url = https://github.com/cran/IFRF
 [submodule "IFTPredictor"]
 	path = IFTPredictor
 	url = https://github.com/cran/IFTPredictor
@@ -10496,6 +10499,9 @@
 [submodule "LeafArea"]
 	path = LeafArea
 	url = https://github.com/cran/LeafArea
+[submodule "LeafInjuryR"]
+	path = LeafInjuryR
+	url = https://github.com/cran/LeafInjuryR
 [submodule "LearnBayes"]
 	path = LearnBayes
 	url = https://github.com/cran/LearnBayes
@@ -14546,6 +14552,9 @@
 [submodule "Partiallyoverlapping"]
 	path = Partiallyoverlapping
 	url = https://github.com/cran/Partiallyoverlapping
+[submodule "PastMoments"]
+	path = PastMoments
+	url = https://github.com/cran/PastMoments
 [submodule "Path.Analysis"]
 	path = Path.Analysis
 	url = https://github.com/cran/Path.Analysis
@@ -17015,6 +17024,9 @@
 [submodule "RcausalEGM"]
 	path = RcausalEGM
 	url = https://github.com/cran/RcausalEGM
+[submodule "Rcausality"]
+	path = Rcausality
+	url = https://github.com/cran/Rcausality
 [submodule "Rcereal"]
 	path = Rcereal
 	url = https://github.com/cran/Rcereal
@@ -39785,6 +39797,9 @@
 [submodule "gadjid"]
 	path = gadjid
 	url = https://github.com/cran/gadjid
+[submodule "gaffke"]
+	path = gaffke
+	url = https://github.com/cran/gaffke
 [submodule "gageRR"]
 	path = gageRR
 	url = https://github.com/cran/gageRR
@@ -68150,6 +68165,9 @@
 [submodule "shinybusy"]
 	path = shinybusy
 	url = https://github.com/cran/shinybusy
+[submodule "shinybws"]
+	path = shinybws
+	url = https://github.com/cran/shinybws
 [submodule "shinychat"]
 	path = shinychat
 	url = https://github.com/cran/shinychat
