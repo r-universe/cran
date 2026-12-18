@@ -69530,6 +69530,9 @@
 [submodule "solaR"]
 	path = solaR
 	url = https://github.com/cran/solaR
+[submodule "solaR2"]
+	path = solaR2
+	url = https://github.com/cran/solaR2
 [submodule "solarPos"]
 	path = solarPos
 	url = https://github.com/cran/solarPos
