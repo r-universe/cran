@@ -5087,6 +5087,9 @@
 [submodule "DescribeDisplay"]
 	path = DescribeDisplay
 	url = https://github.com/cran/DescribeDisplay
+[submodule "DescriptStat"]
+	path = DescriptStat
+	url = https://github.com/cran/DescriptStat
 [submodule "DescriptiveRepresentationCalculator"]
 	path = DescriptiveRepresentationCalculator
 	url = https://github.com/cran/DescriptiveRepresentationCalculator
@@ -6899,6 +6902,9 @@
 [submodule "FinCovRegularization"]
 	path = FinCovRegularization
 	url = https://github.com/cran/FinCovRegularization
+[submodule "FinDataClean"]
+	path = FinDataClean
+	url = https://github.com/cran/FinDataClean
 [submodule "FinNet"]
 	path = FinNet
 	url = https://github.com/cran/FinNet
@@ -17441,6 +17447,9 @@
 [submodule "RecoverMetricsR"]
 	path = RecoverMetricsR
 	url = https://github.com/cran/RecoverMetricsR
+[submodule "RedKinNet"]
+	path = RedKinNet
+	url = https://github.com/cran/RedKinNet
 [submodule "RedditExtractoR"]
 	path = RedditExtractoR
 	url = https://github.com/cran/RedditExtractoR
@@ -21212,6 +21221,9 @@
 [submodule "TidyPanel"]
 	path = TidyPanel
 	url = https://github.com/cran/TidyPanel
+[submodule "TidyTimeSeries"]
+	path = TidyTimeSeries
+	url = https://github.com/cran/TidyTimeSeries
 [submodule "TieFreeCensor"]
 	path = TieFreeCensor
 	url = https://github.com/cran/TieFreeCensor
@@ -32216,6 +32228,9 @@
 [submodule "dagwood"]
 	path = dagwood
 	url = https://github.com/cran/dagwood
+[submodule "dahcalc"]
+	path = dahcalc
+	url = https://github.com/cran/dahcalc
 [submodule "daiR"]
 	path = daiR
 	url = https://github.com/cran/daiR
@@ -58736,6 +58751,9 @@
 [submodule "plotscaper"]
 	path = plotscaper
 	url = https://github.com/cran/plotscaper
+[submodule "plotsizing"]
+	path = plotsizing
+	url = https://github.com/cran/plotsizing
 [submodule "plotthis"]
 	path = plotthis
 	url = https://github.com/cran/plotthis
@@ -65915,6 +65933,9 @@
 [submodule "rwhatsapp"]
 	path = rwhatsapp
 	url = https://github.com/cran/rwhatsapp
+[submodule "rwhiterabbit"]
+	path = rwhiterabbit
+	url = https://github.com/cran/rwhiterabbit
 [submodule "rwicc"]
 	path = rwicc
 	url = https://github.com/cran/rwicc
@@ -78491,9 +78512,6 @@
 [submodule "zoid"]
 	path = zoid
 	url = https://github.com/cran/zoid
-[submodule "zoltr"]
-	path = zoltr
-	url = https://github.com/cran/zoltr
 [submodule "zonebuilder"]
 	path = zonebuilder
 	url = https://github.com/cran/zonebuilder
@@ -78542,9 +78560,6 @@
 [submodule "ztpln"]
 	path = ztpln
 	url = https://github.com/cran/ztpln
-[submodule "ztype"]
-	path = ztype
-	url = https://github.com/cran/ztype
 [submodule "zubin"]
 	path = zubin
 	url = https://github.com/cran/zubin
