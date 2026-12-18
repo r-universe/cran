@@ -1694,6 +1694,9 @@
 [submodule "BayesESS"]
 	path = BayesESS
 	url = https://github.com/cran/BayesESS
+[submodule "BayesETS"]
+	path = BayesETS
+	url = https://github.com/cran/BayesETS
 [submodule "BayesFBHborrow"]
 	path = BayesFBHborrow
 	url = https://github.com/cran/BayesFBHborrow
@@ -18590,6 +18593,9 @@
 [submodule "SIBERG"]
 	path = SIBERG
 	url = https://github.com/cran/SIBERG
+[submodule "SICoxCURE"]
+	path = SICoxCURE
+	url = https://github.com/cran/SICoxCURE
 [submodule "SID"]
 	path = SID
 	url = https://github.com/cran/SID
@@ -48590,6 +48596,9 @@
 [submodule "llm.api"]
 	path = llm.api
 	url = https://github.com/cran/llm.api
+[submodule "llmClassificR"]
+	path = llmClassificR
+	url = https://github.com/cran/llmClassificR
 [submodule "llmclean"]
 	path = llmclean
 	url = https://github.com/cran/llmclean
@@ -58349,6 +58358,9 @@
 [submodule "pipetime"]
 	path = pipetime
 	url = https://github.com/cran/pipetime
+[submodule "pippy"]
+	path = pippy
+	url = https://github.com/cran/pippy
 [submodule "pipr"]
 	path = pipr
 	url = https://github.com/cran/pipr
@@ -70646,6 +70658,9 @@
 [submodule "squid"]
 	path = squid
 	url = https://github.com/cran/squid
+[submodule "squidSim"]
+	path = squidSim
+	url = https://github.com/cran/squidSim
 [submodule "squids"]
 	path = squids
 	url = https://github.com/cran/squids
