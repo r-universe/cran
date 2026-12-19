@@ -36677,6 +36677,9 @@
 [submodule "evclass"]
 	path = evclass
 	url = https://github.com/cran/evclass
+[submodule "evclust"]
+	path = evclust
+	url = https://github.com/cran/evclust
 [submodule "evd"]
 	path = evd
 	url = https://github.com/cran/evd
@@ -36785,6 +36788,9 @@
 [submodule "evprof"]
 	path = evprof
 	url = https://github.com/cran/evprof
+[submodule "evreg"]
+	path = evreg
+	url = https://github.com/cran/evreg
 [submodule "evsim"]
 	path = evsim
 	url = https://github.com/cran/evsim
