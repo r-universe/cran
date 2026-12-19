@@ -10676,6 +10676,9 @@
 [submodule "LogicReg"]
 	path = LogicReg
 	url = https://github.com/cran/LogicReg
+[submodule "LogisNormIntegral"]
+	path = LogisNormIntegral
+	url = https://github.com/cran/LogisNormIntegral
 [submodule "LogisticCopula"]
 	path = LogisticCopula
 	url = https://github.com/cran/LogisticCopula
@@ -12710,6 +12713,9 @@
 [submodule "NHSRwaitinglist"]
 	path = NHSRwaitinglist
 	url = https://github.com/cran/NHSRwaitinglist
+[submodule "NHSWaitRisk"]
+	path = NHSWaitRisk
+	url = https://github.com/cran/NHSWaitRisk
 [submodule "NIMAA"]
 	path = NIMAA
 	url = https://github.com/cran/NIMAA
@@ -21686,6 +21692,9 @@
 [submodule "UniversalCVI"]
 	path = UniversalCVI
 	url = https://github.com/cran/UniversalCVI
+[submodule "UniversalShrink"]
+	path = UniversalShrink
+	url = https://github.com/cran/UniversalShrink
 [submodule "Uno"]
 	path = Uno
 	url = https://github.com/cran/Uno
@@ -24302,6 +24311,9 @@
 [submodule "arg"]
 	path = arg
 	url = https://github.com/cran/arg
+[submodule "argitect"]
+	path = argitect
+	url = https://github.com/cran/argitect
 [submodule "argminCS"]
 	path = argminCS
 	url = https://github.com/cran/argminCS
@@ -38555,6 +38567,9 @@
 [submodule "flexCountReg"]
 	path = flexCountReg
 	url = https://github.com/cran/flexCountReg
+[submodule "flexFD"]
+	path = flexFD
+	url = https://github.com/cran/flexFD
 [submodule "flexFitR"]
 	path = flexFitR
 	url = https://github.com/cran/flexFitR
@@ -39332,6 +39347,9 @@
 [submodule "frictionless"]
 	path = frictionless
 	url = https://github.com/cran/frictionless
+[submodule "friendlycells"]
+	path = friendlycells
+	url = https://github.com/cran/friendlycells
 [submodule "friendlynumber"]
 	path = friendlynumber
 	url = https://github.com/cran/friendlynumber
@@ -41117,6 +41135,9 @@
 [submodule "ggeffects"]
 	path = ggeffects
 	url = https://github.com/cran/ggeffects
+[submodule "ggelato"]
+	path = ggelato
+	url = https://github.com/cran/ggelato
 [submodule "ggenealogy"]
 	path = ggenealogy
 	url = https://github.com/cran/ggenealogy
@@ -49886,6 +49907,9 @@
 [submodule "marginme"]
 	path = marginme
 	url = https://github.com/cran/marginme
+[submodule "marginplyr"]
+	path = marginplyr
+	url = https://github.com/cran/marginplyr
 [submodule "margins"]
 	path = margins
 	url = https://github.com/cran/margins
@@ -51059,6 +51083,9 @@
 [submodule "metro"]
 	path = metro
 	url = https://github.com/cran/metro
+[submodule "metrodag"]
+	path = metrodag
+	url = https://github.com/cran/metrodag
 [submodule "metropolis"]
 	path = metropolis
 	url = https://github.com/cran/metropolis
@@ -52328,6 +52355,9 @@
 [submodule "modelfree"]
 	path = modelfree
 	url = https://github.com/cran/modelfree
+[submodule "modelgate"]
+	path = modelgate
+	url = https://github.com/cran/modelgate
 [submodule "modelimpact"]
 	path = modelimpact
 	url = https://github.com/cran/modelimpact
@@ -68528,6 +68558,9 @@
 [submodule "siie"]
 	path = siie
 	url = https://github.com/cran/siie
+[submodule "sikdr"]
+	path = sikdr
+	url = https://github.com/cran/sikdr
 [submodule "siland"]
 	path = siland
 	url = https://github.com/cran/siland
@@ -72050,6 +72083,9 @@
 [submodule "surveyCV"]
 	path = surveyCV
 	url = https://github.com/cran/surveyCV
+[submodule "surveyIDmasker"]
+	path = surveyIDmasker
+	url = https://github.com/cran/surveyIDmasker
 [submodule "surveyPrev"]
 	path = surveyPrev
 	url = https://github.com/cran/surveyPrev
@@ -74879,6 +74915,9 @@
 [submodule "trc"]
 	path = trc
 	url = https://github.com/cran/trc
+[submodule "trca"]
+	path = trca
+	url = https://github.com/cran/trca
 [submodule "trdist"]
 	path = trdist
 	url = https://github.com/cran/trdist
