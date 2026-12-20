@@ -19982,9 +19982,6 @@
 [submodule "SpatialEpi"]
 	path = SpatialEpi
 	url = https://github.com/cran/SpatialEpi
-[submodule "SpatialExtremes"]
-	path = SpatialExtremes
-	url = https://github.com/cran/SpatialExtremes
 [submodule "SpatialGEV"]
 	path = SpatialGEV
 	url = https://github.com/cran/SpatialGEV
@@ -47858,9 +47855,6 @@
 [submodule "lavaangui"]
 	path = lavaangui
 	url = https://github.com/cran/lavaangui
-[submodule "lavacreg"]
-	path = lavacreg
-	url = https://github.com/cran/lavacreg
 [submodule "lavinteract"]
 	path = lavinteract
 	url = https://github.com/cran/lavinteract
@@ -72782,9 +72776,6 @@
 [submodule "tagtools"]
 	path = tagtools
 	url = https://github.com/cran/tagtools
-[submodule "tailDepFun"]
-	path = tailDepFun
-	url = https://github.com/cran/tailDepFun
 [submodule "tailTransform"]
 	path = tailTransform
 	url = https://github.com/cran/tailTransform
