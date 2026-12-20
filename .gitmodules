@@ -8606,6 +8606,9 @@
 [submodule "HWEintrinsic"]
 	path = HWEintrinsic
 	url = https://github.com/cran/HWEintrinsic
+[submodule "HWInfoLSTM"]
+	path = HWInfoLSTM
+	url = https://github.com/cran/HWInfoLSTM
 [submodule "HYDROCAL"]
 	path = HYDROCAL
 	url = https://github.com/cran/HYDROCAL
@@ -11243,9 +11246,6 @@
 [submodule "MLCM"]
 	path = MLCM
 	url = https://github.com/cran/MLCM
-[submodule "MLCOPULA"]
-	path = MLCOPULA
-	url = https://github.com/cran/MLCOPULA
 [submodule "MLCausal"]
 	path = MLCausal
 	url = https://github.com/cran/MLCausal
@@ -20981,6 +20981,9 @@
 [submodule "TVMVP"]
 	path = TVMVP
 	url = https://github.com/cran/TVMVP
+[submodule "TVSurvBART"]
+	path = TVSurvBART
+	url = https://github.com/cran/TVSurvBART
 [submodule "TWW"]
 	path = TWW
 	url = https://github.com/cran/TWW
@@ -42092,6 +42095,9 @@
 [submodule "glmpermu"]
 	path = glmpermu
 	url = https://github.com/cran/glmpermu
+[submodule "glmseg"]
+	path = glmseg
+	url = https://github.com/cran/glmseg
 [submodule "glmtlp"]
 	path = glmtlp
 	url = https://github.com/cran/glmtlp
@@ -77729,6 +77735,9 @@
 [submodule "wk"]
 	path = wk
 	url = https://github.com/cran/wk
+[submodule "wkNNMI"]
+	path = wkNNMI
+	url = https://github.com/cran/wkNNMI
 [submodule "wkb"]
 	path = wkb
 	url = https://github.com/cran/wkb
