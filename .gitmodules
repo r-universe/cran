@@ -9830,6 +9830,9 @@
 [submodule "KMunicate"]
 	path = KMunicate
 	url = https://github.com/cran/KMunicate
+[submodule "KNN.normalization"]
+	path = KNN.normalization
+	url = https://github.com/cran/KNN.normalization
 [submodule "KNNShiny"]
 	path = KNNShiny
 	url = https://github.com/cran/KNNShiny
@@ -22787,6 +22790,9 @@
 [submodule "acmgscaler"]
 	path = acmgscaler
 	url = https://github.com/cran/acmgscaler
+[submodule "acmgvalidator"]
+	path = acmgvalidator
+	url = https://github.com/cran/acmgvalidator
 [submodule "acnr"]
 	path = acnr
 	url = https://github.com/cran/acnr
@@ -38885,6 +38891,9 @@
 [submodule "foodwebr"]
 	path = foodwebr
 	url = https://github.com/cran/foodwebr
+[submodule "foosball3"]
+	path = foosball3
+	url = https://github.com/cran/foosball3
 [submodule "footBayes"]
 	path = footBayes
 	url = https://github.com/cran/footBayes
@@ -63704,6 +63713,9 @@
 [submodule "resmush"]
 	path = resmush
 	url = https://github.com/cran/resmush
+[submodule "resolveR"]
+	path = resolveR
+	url = https://github.com/cran/resolveR
 [submodule "resourcecode"]
 	path = resourcecode
 	url = https://github.com/cran/resourcecode
@@ -70949,6 +70961,9 @@
 [submodule "stRoke"]
 	path = stRoke
 	url = https://github.com/cran/stRoke
+[submodule "stUPscales"]
+	path = stUPscales
+	url = https://github.com/cran/stUPscales
 [submodule "sta"]
 	path = sta
 	url = https://github.com/cran/sta
