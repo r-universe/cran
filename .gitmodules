@@ -3791,6 +3791,9 @@
 [submodule "Compositional"]
 	path = Compositional
 	url = https://github.com/cran/Compositional
+[submodule "CompositionalCRSE"]
+	path = CompositionalCRSE
+	url = https://github.com/cran/CompositionalCRSE
 [submodule "CompositionalClust"]
 	path = CompositionalClust
 	url = https://github.com/cran/CompositionalClust
@@ -8153,6 +8156,9 @@
 [submodule "GiniDistance"]
 	path = GiniDistance
 	url = https://github.com/cran/GiniDistance
+[submodule "GiniWegNeg"]
+	path = GiniWegNeg
+	url = https://github.com/cran/GiniWegNeg
 [submodule "GitAI"]
 	path = GitAI
 	url = https://github.com/cran/GitAI
@@ -11246,6 +11252,9 @@
 [submodule "MLCM"]
 	path = MLCM
 	url = https://github.com/cran/MLCM
+[submodule "MLCOPULA"]
+	path = MLCOPULA
+	url = https://github.com/cran/MLCOPULA
 [submodule "MLCausal"]
 	path = MLCausal
 	url = https://github.com/cran/MLCausal
@@ -14981,6 +14990,9 @@
 [submodule "Power2Stage"]
 	path = Power2Stage
 	url = https://github.com/cran/Power2Stage
+[submodule "PowerRanger"]
+	path = PowerRanger
+	url = https://github.com/cran/PowerRanger
 [submodule "PowerSDI"]
 	path = PowerSDI
 	url = https://github.com/cran/PowerSDI
@@ -26981,6 +26993,9 @@
 [submodule "bootnet"]
 	path = bootnet
 	url = https://github.com/cran/bootnet
+[submodule "bootqcc"]
+	path = bootqcc
+	url = https://github.com/cran/bootqcc
 [submodule "bootruin"]
 	path = bootruin
 	url = https://github.com/cran/bootruin
@@ -27401,6 +27416,9 @@
 [submodule "bssbinom"]
 	path = bssbinom
 	url = https://github.com/cran/bssbinom
+[submodule "bssd"]
+	path = bssd
+	url = https://github.com/cran/bssd
 [submodule "bssm"]
 	path = bssm
 	url = https://github.com/cran/bssm
@@ -33521,6 +33539,9 @@
 [submodule "diagmeta"]
 	path = diagmeta
 	url = https://github.com/cran/diagmeta
+[submodule "diagnosticSummary"]
+	path = diagnosticSummary
+	url = https://github.com/cran/diagnosticSummary
 [submodule "diagonals"]
 	path = diagonals
 	url = https://github.com/cran/diagonals
@@ -39647,6 +39668,9 @@
 [submodule "fusedTree"]
 	path = fusedTree
 	url = https://github.com/cran/fusedTree
+[submodule "fusednet"]
+	path = fusednet
+	url = https://github.com/cran/fusednet
 [submodule "fusen"]
 	path = fusen
 	url = https://github.com/cran/fusen
@@ -46775,6 +46799,9 @@
 [submodule "jot"]
 	path = jot
 	url = https://github.com/cran/jot
+[submodule "jouriepi"]
+	path = jouriepi
+	url = https://github.com/cran/jouriepi
 [submodule "journalR"]
 	path = journalR
 	url = https://github.com/cran/journalR
@@ -46904,6 +46931,9 @@
 [submodule "jubilee"]
 	path = jubilee
 	url = https://github.com/cran/jubilee
+[submodule "judgeaudit"]
+	path = judgeaudit
+	url = https://github.com/cran/judgeaudit
 [submodule "juicedown"]
 	path = juicedown
 	url = https://github.com/cran/juicedown
@@ -47936,6 +47966,9 @@
 [submodule "lbugr"]
 	path = lbugr
 	url = https://github.com/cran/lbugr
+[submodule "lcamate"]
+	path = lcamate
+	url = https://github.com/cran/lcamate
 [submodule "lcars"]
 	path = lcars
 	url = https://github.com/cran/lcars
@@ -50630,6 +50663,9 @@
 [submodule "medrxivr"]
 	path = medrxivr
 	url = https://github.com/cran/medrxivr
+[submodule "medsamplesize"]
+	path = medsamplesize
+	url = https://github.com/cran/medsamplesize
 [submodule "meerva"]
 	path = meerva
 	url = https://github.com/cran/meerva
@@ -53285,6 +53321,9 @@
 [submodule "multigroup.vaccine"]
 	path = multigroup.vaccine
 	url = https://github.com/cran/multigroup.vaccine
+[submodule "multihazard"]
+	path = multihazard
+	url = https://github.com/cran/multihazard
 [submodule "multilandr"]
 	path = multilandr
 	url = https://github.com/cran/multilandr
@@ -62765,6 +62804,9 @@
 [submodule "rdist"]
 	path = rdist
 	url = https://github.com/cran/rdist
+[submodule "rdittools"]
+	path = rdittools
+	url = https://github.com/cran/rdittools
 [submodule "rdiversity"]
 	path = rdiversity
 	url = https://github.com/cran/rdiversity
