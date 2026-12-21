@@ -44876,9 +44876,6 @@
 [submodule "iZID"]
 	path = iZID
 	url = https://github.com/cran/iZID
-[submodule "iadf"]
-	path = iadf
-	url = https://github.com/cran/iadf
 [submodule "iai"]
 	path = iai
 	url = https://github.com/cran/iai
@@ -75845,9 +75842,6 @@
 [submodule "ukpolice"]
 	path = ukpolice
 	url = https://github.com/cran/ukpolice
-[submodule "ulex"]
-	path = ulex
-	url = https://github.com/cran/ulex
 [submodule "ulid"]
 	path = ulid
 	url = https://github.com/cran/ulid
