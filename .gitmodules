@@ -32432,9 +32432,6 @@
 [submodule "datadiff"]
 	path = datadiff
 	url = https://github.com/cran/datadiff
-[submodule "datadogr"]
-	path = datadogr
-	url = https://github.com/cran/datadogr
 [submodule "datadriftR"]
 	path = datadriftR
 	url = https://github.com/cran/datadriftR
