@@ -27929,6 +27929,9 @@
 [submodule "carbonr"]
 	path = carbonr
 	url = https://github.com/cran/carbonr
+[submodule "carbr"]
+	path = carbr
+	url = https://github.com/cran/carbr
 [submodule "carcass"]
 	path = carcass
 	url = https://github.com/cran/carcass
@@ -28691,6 +28694,9 @@
 [submodule "chainbinomial"]
 	path = chainbinomial
 	url = https://github.com/cran/chainbinomial
+[submodule "chainlink"]
+	path = chainlink
+	url = https://github.com/cran/chainlink
 [submodule "chameleon"]
 	path = chameleon
 	url = https://github.com/cran/chameleon
@@ -51953,6 +51959,9 @@
 [submodule "mlergm"]
 	path = mlergm
 	url = https://github.com/cran/mlergm
+[submodule "mlesky"]
+	path = mlesky
+	url = https://github.com/cran/mlesky
 [submodule "mlexperiments"]
 	path = mlexperiments
 	url = https://github.com/cran/mlexperiments
@@ -68960,6 +68969,9 @@
 [submodule "sinib"]
 	path = sinib
 	url = https://github.com/cran/sinib
+[submodule "siopr"]
+	path = siopr
+	url = https://github.com/cran/siopr
 [submodule "siplab"]
 	path = siplab
 	url = https://github.com/cran/siplab
