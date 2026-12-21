@@ -35279,6 +35279,9 @@
 [submodule "ecan"]
 	path = ecan
 	url = https://github.com/cran/ecan
+[submodule "ecatools"]
+	path = ecatools
+	url = https://github.com/cran/ecatools
 [submodule "ecb"]
 	path = ecb
 	url = https://github.com/cran/ecb
@@ -41216,6 +41219,9 @@
 [submodule "ggforestplotR"]
 	path = ggforestplotR
 	url = https://github.com/cran/ggforestplotR
+[submodule "ggforma"]
+	path = ggforma
+	url = https://github.com/cran/ggforma
 [submodule "ggformula"]
 	path = ggformula
 	url = https://github.com/cran/ggformula
@@ -48251,6 +48257,9 @@
 [submodule "levitate"]
 	path = levitate
 	url = https://github.com/cran/levitate
+[submodule "lex1dx"]
+	path = lex1dx
+	url = https://github.com/cran/lex1dx
 [submodule "lexRankr"]
 	path = lexRankr
 	url = https://github.com/cran/lexRankr
