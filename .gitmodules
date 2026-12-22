@@ -52610,6 +52610,9 @@
 [submodule "monreg"]
 	path = monreg
 	url = https://github.com/cran/monreg
+[submodule "monteriskr"]
+	path = monteriskr
+	url = https://github.com/cran/monteriskr
 [submodule "moocore"]
 	path = moocore
 	url = https://github.com/cran/moocore
@@ -72422,6 +72425,9 @@
 [submodule "svydiags"]
 	path = svydiags
 	url = https://github.com/cran/svydiags
+[submodule "svylearn"]
+	path = svylearn
+	url = https://github.com/cran/svylearn
 [submodule "svylme"]
 	path = svylme
 	url = https://github.com/cran/svylme
