@@ -3644,6 +3644,9 @@
 [submodule "CodelistGenerator"]
 	path = CodelistGenerator
 	url = https://github.com/cran/CodelistGenerator
+[submodule "Cohort2Trajectory"]
+	path = Cohort2Trajectory
+	url = https://github.com/cran/Cohort2Trajectory
 [submodule "CohortCharacteristics"]
 	path = CohortCharacteristics
 	url = https://github.com/cran/CohortCharacteristics
@@ -3767,6 +3770,9 @@
 [submodule "CompRiskRel"]
 	path = CompRiskRel
 	url = https://github.com/cran/CompRiskRel
+[submodule "CompStellation"]
+	path = CompStellation
+	url = https://github.com/cran/CompStellation
 [submodule "CompareMultipleModels"]
 	path = CompareMultipleModels
 	url = https://github.com/cran/CompareMultipleModels
@@ -12941,6 +12947,9 @@
 [submodule "NameNeedle"]
 	path = NameNeedle
 	url = https://github.com/cran/NameNeedle
+[submodule "NashKG"]
+	path = NashKG
+	url = https://github.com/cran/NashKG
 [submodule "NatParksPalettes"]
 	path = NatParksPalettes
 	url = https://github.com/cran/NatParksPalettes
@@ -21332,6 +21341,9 @@
 [submodule "TrafficBDE"]
 	path = TrafficBDE
 	url = https://github.com/cran/TrafficBDE
+[submodule "TrajectoryMarkovAnalysis"]
+	path = TrajectoryMarkovAnalysis
+	url = https://github.com/cran/TrajectoryMarkovAnalysis
 [submodule "TransHDM"]
 	path = TransHDM
 	url = https://github.com/cran/TransHDM
@@ -26801,6 +26813,9 @@
 [submodule "bnmonitor"]
 	path = bnmonitor
 	url = https://github.com/cran/bnmonitor
+[submodule "bnmops"]
+	path = bnmops
+	url = https://github.com/cran/bnmops
 [submodule "bnnSurvival"]
 	path = bnnSurvival
 	url = https://github.com/cran/bnnSurvival
@@ -26984,6 +26999,9 @@
 [submodule "bootkmeans"]
 	path = bootkmeans
 	url = https://github.com/cran/bootkmeans
+[submodule "bootlace"]
+	path = bootlace
+	url = https://github.com/cran/bootlace
 [submodule "bootmlm"]
 	path = bootmlm
 	url = https://github.com/cran/bootmlm
