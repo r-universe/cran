@@ -27728,6 +27728,9 @@
 [submodule "calendar"]
 	path = calendar
 	url = https://github.com/cran/calendar
+[submodule "calibcheck"]
+	path = calibcheck
+	url = https://github.com/cran/calibcheck
 [submodule "calibmsm"]
 	path = calibmsm
 	url = https://github.com/cran/calibmsm
@@ -68591,6 +68594,9 @@
 [submodule "sigclust"]
 	path = sigclust
 	url = https://github.com/cran/sigclust
+[submodule "sightlines"]
+	path = sightlines
+	url = https://github.com/cran/sightlines
 [submodule "sigmajs"]
 	path = sigmajs
 	url = https://github.com/cran/sigmajs
