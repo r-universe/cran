@@ -5531,6 +5531,9 @@
 [submodule "ECoL"]
 	path = ECoL
 	url = https://github.com/cran/ECoL
+[submodule "EDAC"]
+	path = EDAC
+	url = https://github.com/cran/EDAC
 [submodule "EDAForge"]
 	path = EDAForge
 	url = https://github.com/cran/EDAForge
@@ -30419,6 +30422,9 @@
 [submodule "compound.Cox"]
 	path = compound.Cox
 	url = https://github.com/cran/compound.Cox
+[submodule "compphysiol"]
+	path = compphysiol
+	url = https://github.com/cran/compphysiol
 [submodule "comprehenr"]
 	path = comprehenr
 	url = https://github.com/cran/comprehenr
@@ -48386,6 +48392,9 @@
 [submodule "librarysnapshot"]
 	path = librarysnapshot
 	url = https://github.com/cran/librarysnapshot
+[submodule "libsaemR"]
+	path = libsaemR
+	url = https://github.com/cran/libsaemR
 [submodule "libstable4u"]
 	path = libstable4u
 	url = https://github.com/cran/libstable4u
@@ -51008,6 +51017,9 @@
 [submodule "metalite.table1"]
 	path = metalite.table1
 	url = https://github.com/cran/metalite.table1
+[submodule "metamatsindiv"]
+	path = metamatsindiv
+	url = https://github.com/cran/metamatsindiv
 [submodule "metamedian"]
 	path = metamedian
 	url = https://github.com/cran/metamedian
@@ -54758,6 +54770,9 @@
 [submodule "nlmixr2autoinit"]
 	path = nlmixr2autoinit
 	url = https://github.com/cran/nlmixr2autoinit
+[submodule "nlmixr2bayes"]
+	path = nlmixr2bayes
+	url = https://github.com/cran/nlmixr2bayes
 [submodule "nlmixr2data"]
 	path = nlmixr2data
 	url = https://github.com/cran/nlmixr2data
@@ -59690,6 +59705,9 @@
 [submodule "prcbench"]
 	path = prcbench
 	url = https://github.com/cran/prcbench
+[submodule "prcoords"]
+	path = prcoords
+	url = https://github.com/cran/prcoords
 [submodule "prcr"]
 	path = prcr
 	url = https://github.com/cran/prcr
@@ -61484,6 +61502,9 @@
 [submodule "r2glmm"]
 	path = r2glmm
 	url = https://github.com/cran/r2glmm
+[submodule "r2lambda"]
+	path = r2lambda
+	url = https://github.com/cran/r2lambda
 [submodule "r2mlm"]
 	path = r2mlm
 	url = https://github.com/cran/r2mlm
