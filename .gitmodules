@@ -65789,6 +65789,9 @@
 [submodule "rtide"]
 	path = rtide
 	url = https://github.com/cran/rtide
+[submodule "rtika"]
+	path = rtika
+	url = https://github.com/cran/rtika
 [submodule "rtiktokads"]
 	path = rtiktokads
 	url = https://github.com/cran/rtiktokads
