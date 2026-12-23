@@ -51248,6 +51248,9 @@
 [submodule "mgcViz"]
 	path = mgcViz
 	url = https://github.com/cran/mgcViz
+[submodule "mgcpd"]
+	path = mgcpd
+	url = https://github.com/cran/mgcpd
 [submodule "mgcv"]
 	path = mgcv
 	url = https://github.com/cran/mgcv
