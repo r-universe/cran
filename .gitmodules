@@ -26855,6 +26855,9 @@
 [submodule "bocel"]
 	path = bocel
 	url = https://github.com/cran/bocel
+[submodule "bodcheck"]
+	path = bodcheck
+	url = https://github.com/cran/bodcheck
 [submodule "bodenmiller"]
 	path = bodenmiller
 	url = https://github.com/cran/bodenmiller
