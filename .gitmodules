@@ -37424,9 +37424,6 @@
 [submodule "fad"]
 	path = fad
 	url = https://github.com/cran/fad
-[submodule "faersquarterlydata"]
-	path = faersquarterlydata
-	url = https://github.com/cran/faersquarterlydata
 [submodule "fahb"]
 	path = fahb
 	url = https://github.com/cran/fahb
