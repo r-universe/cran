@@ -15488,6 +15488,9 @@
 [submodule "QuickJSR"]
 	path = QuickJSR
 	url = https://github.com/cran/QuickJSR
+[submodule "QuipuDocs"]
+	path = QuipuDocs
+	url = https://github.com/cran/QuipuDocs
 [submodule "QurvE"]
 	path = QurvE
 	url = https://github.com/cran/QurvE
@@ -22196,6 +22199,9 @@
 [submodule "WRestimates"]
 	path = WRestimates
 	url = https://github.com/cran/WRestimates
+[submodule "WRite"]
+	path = WRite
+	url = https://github.com/cran/WRite
 [submodule "WSCdata"]
 	path = WSCdata
 	url = https://github.com/cran/WSCdata
@@ -25943,6 +25949,9 @@
 [submodule "betaregscale"]
 	path = betaregscale
 	url = https://github.com/cran/betaregscale
+[submodule "betascoreBP"]
+	path = betascoreBP
+	url = https://github.com/cran/betascoreBP
 [submodule "betaselectr"]
 	path = betaselectr
 	url = https://github.com/cran/betaselectr
@@ -28586,6 +28595,9 @@
 [submodule "centr"]
 	path = centr
 	url = https://github.com/cran/centr
+[submodule "centralplaces"]
+	path = centralplaces
+	url = https://github.com/cran/centralplaces
 [submodule "centrifugeR"]
 	path = centrifugeR
 	url = https://github.com/cran/centrifugeR
@@ -38186,6 +38198,9 @@
 [submodule "fhircrackr"]
 	path = fhircrackr
 	url = https://github.com/cran/fhircrackr
+[submodule "fhirviews"]
+	path = fhirviews
+	url = https://github.com/cran/fhirviews
 [submodule "fiber"]
 	path = fiber
 	url = https://github.com/cran/fiber
@@ -38534,6 +38549,9 @@
 [submodule "fixedTimeEvents"]
 	path = fixedTimeEvents
 	url = https://github.com/cran/fixedTimeEvents
+[submodule "fixedincome"]
+	path = fixedincome
+	url = https://github.com/cran/fixedincome
 [submodule "fixerapi"]
 	path = fixerapi
 	url = https://github.com/cran/fixerapi
@@ -41516,6 +41534,9 @@
 [submodule "ggplot2movies"]
 	path = ggplot2movies
 	url = https://github.com/cran/ggplot2movies
+[submodule "ggplot3d"]
+	path = ggplot3d
+	url = https://github.com/cran/ggplot3d
 [submodule "ggplotAssist"]
 	path = ggplotAssist
 	url = https://github.com/cran/ggplotAssist
@@ -45938,6 +45959,9 @@
 [submodule "interlineaR"]
 	path = interlineaR
 	url = https://github.com/cran/interlineaR
+[submodule "internetdata"]
+	path = internetdata
+	url = https://github.com/cran/internetdata
 [submodule "interp"]
 	path = interp
 	url = https://github.com/cran/interp
@@ -49358,6 +49382,9 @@
 [submodule "ltc"]
 	path = ltc
 	url = https://github.com/cran/ltc
+[submodule "ltcodes"]
+	path = ltcodes
+	url = https://github.com/cran/ltcodes
 [submodule "lterdatasampler"]
 	path = lterdatasampler
 	url = https://github.com/cran/lterdatasampler
@@ -57773,6 +57800,9 @@
 [submodule "pedigreemm"]
 	path = pedigreemm
 	url = https://github.com/cran/pedigreemm
+[submodule "pedkindraw"]
+	path = pedkindraw
+	url = https://github.com/cran/pedkindraw
 [submodule "pedmut"]
 	path = pedmut
 	url = https://github.com/cran/pedmut
@@ -62543,6 +62573,9 @@
 [submodule "rbcmodel"]
 	path = rbcmodel
 	url = https://github.com/cran/rbcmodel
+[submodule "rbe"]
+	path = rbe
+	url = https://github.com/cran/rbe
 [submodule "rbedrock"]
 	path = rbedrock
 	url = https://github.com/cran/rbedrock
@@ -66644,6 +66677,9 @@
 [submodule "satres"]
 	path = satres
 	url = https://github.com/cran/satres
+[submodule "saunadata"]
+	path = saunadata
+	url = https://github.com/cran/saunadata
 [submodule "savonliquide"]
 	path = savonliquide
 	url = https://github.com/cran/savonliquide
@@ -77135,6 +77171,9 @@
 [submodule "vpc"]
 	path = vpc
 	url = https://github.com/cran/vpc
+[submodule "vpndetection"]
+	path = vpndetection
+	url = https://github.com/cran/vpndetection
 [submodule "vprint"]
 	path = vprint
 	url = https://github.com/cran/vprint
