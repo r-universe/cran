@@ -17306,6 +17306,9 @@
 [submodule "RcppNumerical"]
 	path = RcppNumerical
 	url = https://github.com/cran/RcppNumerical
+[submodule "RcppOptimLib"]
+	path = RcppOptimLib
+	url = https://github.com/cran/RcppOptimLib
 [submodule "RcppParallel"]
 	path = RcppParallel
 	url = https://github.com/cran/RcppParallel
