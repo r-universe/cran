@@ -6197,6 +6197,9 @@
 [submodule "EstimDiagnostics"]
 	path = EstimDiagnostics
 	url = https://github.com/cran/EstimDiagnostics
+[submodule "EstimStableSDE"]
+	path = EstimStableSDE
+	url = https://github.com/cran/EstimStableSDE
 [submodule "EstimateBreed"]
 	path = EstimateBreed
 	url = https://github.com/cran/EstimateBreed
@@ -14552,6 +14555,9 @@
 [submodule "ParDNAcopy"]
 	path = ParDNAcopy
 	url = https://github.com/cran/ParDNAcopy
+[submodule "ParallelDSM"]
+	path = ParallelDSM
+	url = https://github.com/cran/ParallelDSM
 [submodule "ParallelLogger"]
 	path = ParallelLogger
 	url = https://github.com/cran/ParallelLogger
@@ -32468,6 +32474,9 @@
 [submodule "datadriftR"]
 	path = datadriftR
 	url = https://github.com/cran/datadriftR
+[submodule "dataeuropa"]
+	path = dataeuropa
+	url = https://github.com/cran/dataeuropa
 [submodule "dataexcept"]
 	path = dataexcept
 	url = https://github.com/cran/dataexcept
@@ -60800,6 +60809,9 @@
 [submodule "pylintR"]
 	path = pylintR
 	url = https://github.com/cran/pylintR
+[submodule "pyport"]
+	path = pyport
+	url = https://github.com/cran/pyport
 [submodule "pyramid"]
 	path = pyramid
 	url = https://github.com/cran/pyramid
@@ -65459,6 +65471,9 @@
 [submodule "rrMixture"]
 	path = rrMixture
 	url = https://github.com/cran/rrMixture
+[submodule "rrabbit"]
+	path = rrabbit
+	url = https://github.com/cran/rrabbit
 [submodule "rrandvec"]
 	path = rrandvec
 	url = https://github.com/cran/rrandvec
@@ -65981,6 +65996,9 @@
 [submodule "rurl"]
 	path = rurl
 	url = https://github.com/cran/rurl
+[submodule "rusagi"]
+	path = rusagi
+	url = https://github.com/cran/rusagi
 [submodule "rusckersso"]
 	path = rusckersso
 	url = https://github.com/cran/rusckersso
