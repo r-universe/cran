@@ -27932,6 +27932,9 @@
 [submodule "capr"]
 	path = capr
 	url = https://github.com/cran/capr
+[submodule "capre"]
+	path = capre
+	url = https://github.com/cran/capre
 [submodule "captain"]
 	path = captain
 	url = https://github.com/cran/captain
@@ -48419,6 +48422,9 @@
 [submodule "libopenexr"]
 	path = libopenexr
 	url = https://github.com/cran/libopenexr
+[submodule "libqe"]
+	path = libqe
+	url = https://github.com/cran/libqe
 [submodule "libr"]
 	path = libr
 	url = https://github.com/cran/libr
@@ -49457,6 +49463,9 @@
 [submodule "lunar"]
 	path = lunar
 	url = https://github.com/cran/lunar
+[submodule "lunarcast"]
+	path = lunarcast
+	url = https://github.com/cran/lunarcast
 [submodule "lupa"]
 	path = lupa
 	url = https://github.com/cran/lupa
@@ -60677,6 +60686,9 @@
 [submodule "pubrplot"]
 	path = pubrplot
 	url = https://github.com/cran/pubrplot
+[submodule "pubsubr"]
+	path = pubsubr
+	url = https://github.com/cran/pubsubr
 [submodule "pudu"]
 	path = pudu
 	url = https://github.com/cran/pudu
