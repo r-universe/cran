@@ -26936,6 +26936,9 @@
 [submodule "bonsaiforest"]
 	path = bonsaiforest
 	url = https://github.com/cran/bonsaiforest
+[submodule "bonsaiforest2"]
+	path = bonsaiforest2
+	url = https://github.com/cran/bonsaiforest2
 [submodule "bonsaisitter"]
 	path = bonsaisitter
 	url = https://github.com/cran/bonsaisitter
@@ -70283,6 +70286,9 @@
 [submodule "spatialTIME"]
 	path = spatialTIME
 	url = https://github.com/cran/spatialTIME
+[submodule "spatialcluster"]
+	path = spatialcluster
+	url = https://github.com/cran/spatialcluster
 [submodule "spatialcvR"]
 	path = spatialcvR
 	url = https://github.com/cran/spatialcvR
