@@ -62549,6 +62549,9 @@
 [submodule "rayimage"]
 	path = rayimage
 	url = https://github.com/cran/rayimage
+[submodule "raylibr"]
+	path = raylibr
+	url = https://github.com/cran/raylibr
 [submodule "raymolecule"]
 	path = raymolecule
 	url = https://github.com/cran/raymolecule
