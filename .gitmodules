@@ -41837,6 +41837,9 @@
 [submodule "ggtwotone"]
 	path = ggtwotone
 	url = https://github.com/cran/ggtwotone
+[submodule "ggtypst"]
+	path = ggtypst
+	url = https://github.com/cran/ggtypst
 [submodule "ggumap"]
 	path = ggumap
 	url = https://github.com/cran/ggumap
