@@ -17078,6 +17078,9 @@
 [submodule "Rcausality"]
 	path = Rcausality
 	url = https://github.com/cran/Rcausality
+[submodule "RcensusPkg"]
+	path = RcensusPkg
+	url = https://github.com/cran/RcensusPkg
 [submodule "Rcereal"]
 	path = Rcereal
 	url = https://github.com/cran/Rcereal
@@ -41834,6 +41837,9 @@
 [submodule "ggtwotone"]
 	path = ggtwotone
 	url = https://github.com/cran/ggtwotone
+[submodule "ggumap"]
+	path = ggumap
+	url = https://github.com/cran/ggumap
 [submodule "ggupset"]
 	path = ggupset
 	url = https://github.com/cran/ggupset
