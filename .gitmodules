@@ -31904,9 +31904,6 @@
 [submodule "ctgt"]
 	path = ctgt
 	url = https://github.com/cran/ctgt
-[submodule "cthist"]
-	path = cthist
-	url = https://github.com/cran/cthist
 [submodule "cthreshER"]
 	path = cthreshER
 	url = https://github.com/cran/cthreshER
