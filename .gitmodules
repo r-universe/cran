@@ -3101,6 +3101,9 @@
 [submodule "CVD"]
 	path = CVD
 	url = https://github.com/cran/CVD
+[submodule "CVFcentroid"]
+	path = CVFcentroid
+	url = https://github.com/cran/CVFcentroid
 [submodule "CVST"]
 	path = CVST
 	url = https://github.com/cran/CVST
@@ -23174,6 +23177,9 @@
 [submodule "adlift"]
 	path = adlift
 	url = https://github.com/cran/adlift
+[submodule "adm"]
+	path = adm
+	url = https://github.com/cran/adm
 [submodule "admetshiny"]
 	path = admetshiny
 	url = https://github.com/cran/admetshiny
@@ -25499,6 +25505,9 @@
 [submodule "bayesSSM"]
 	path = bayesSSM
 	url = https://github.com/cran/bayesSSM
+[submodule "bayesSampleMix"]
+	path = bayesSampleMix
+	url = https://github.com/cran/bayesSampleMix
 [submodule "bayesSurv"]
 	path = bayesSurv
 	url = https://github.com/cran/bayesSurv
@@ -45227,6 +45236,9 @@
 [submodule "ider"]
 	path = ider
 	url = https://github.com/cran/ider
+[submodule "idi"]
+	path = idi
+	url = https://github.com/cran/idi
 [submodule "idiffomix"]
 	path = idiffomix
 	url = https://github.com/cran/idiffomix
@@ -64040,6 +64052,9 @@
 [submodule "retroglyph"]
 	path = retroglyph
 	url = https://github.com/cran/retroglyph
+[submodule "retrogroup"]
+	path = retrogroup
+	url = https://github.com/cran/retrogroup
 [submodule "retroharmonize"]
 	path = retroharmonize
 	url = https://github.com/cran/retroharmonize
