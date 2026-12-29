@@ -45329,6 +45329,9 @@
 [submodule "ig.vancouver.2014.topcolour"]
 	path = ig.vancouver.2014.topcolour
 	url = https://github.com/cran/ig.vancouver.2014.topcolour
+[submodule "igamingtools"]
+	path = igamingtools
+	url = https://github.com/cran/igamingtools
 [submodule "igcop"]
 	path = igcop
 	url = https://github.com/cran/igcop
@@ -47390,6 +47393,9 @@
 [submodule "kinesis"]
 	path = kinesis
 	url = https://github.com/cran/kinesis
+[submodule "kinryuka"]
+	path = kinryuka
+	url = https://github.com/cran/kinryuka
 [submodule "kinship2"]
 	path = kinship2
 	url = https://github.com/cran/kinship2
@@ -55097,6 +55103,9 @@
 [submodule "nodeSub"]
 	path = nodeSub
 	url = https://github.com/cran/nodeSub
+[submodule "nodecode"]
+	path = nodecode
+	url = https://github.com/cran/nodecode
 [submodule "nodiv"]
 	path = nodiv
 	url = https://github.com/cran/nodiv
@@ -72851,6 +72860,9 @@
 [submodule "sysAgNPs"]
 	path = sysAgNPs
 	url = https://github.com/cran/sysAgNPs
+[submodule "sysPrep"]
+	path = sysPrep
+	url = https://github.com/cran/sysPrep
 [submodule "sysbreak"]
 	path = sysbreak
 	url = https://github.com/cran/sysbreak
