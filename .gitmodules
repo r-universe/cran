@@ -11150,6 +11150,9 @@
 [submodule "MGPSDK"]
 	path = MGPSDK
 	url = https://github.com/cran/MGPSDK
+[submodule "MGRIDCOPULA"]
+	path = MGRIDCOPULA
+	url = https://github.com/cran/MGRIDCOPULA
 [submodule "MGSDA"]
 	path = MGSDA
 	url = https://github.com/cran/MGSDA
@@ -18560,6 +18563,9 @@
 [submodule "SEL"]
 	path = SEL
 	url = https://github.com/cran/SEL
+[submodule "SEMFC"]
+	path = SEMFC
+	url = https://github.com/cran/SEMFC
 [submodule "SEMID"]
 	path = SEMID
 	url = https://github.com/cran/SEMID
@@ -26651,6 +26657,9 @@
 [submodule "blindspiker"]
 	path = blindspiker
 	url = https://github.com/cran/blindspiker
+[submodule "blindssd"]
+	path = blindssd
+	url = https://github.com/cran/blindssd
 [submodule "blink"]
 	path = blink
 	url = https://github.com/cran/blink
@@ -34703,6 +34712,9 @@
 [submodule "dsample"]
 	path = dsample
 	url = https://github.com/cran/dsample
+[submodule "dsarima"]
+	path = dsarima
+	url = https://github.com/cran/dsarima
 [submodule "dsb"]
 	path = dsb
 	url = https://github.com/cran/dsb
@@ -37943,6 +37955,9 @@
 [submodule "fcuk"]
 	path = fcuk
 	url = https://github.com/cran/fcuk
+[submodule "fcv"]
+	path = fcv
+	url = https://github.com/cran/fcv
 [submodule "fdANOVA"]
 	path = fdANOVA
 	url = https://github.com/cran/fdANOVA
@@ -40565,6 +40580,9 @@
 [submodule "genlogis"]
 	path = genlogis
 	url = https://github.com/cran/genlogis
+[submodule "genmeananalysis"]
+	path = genmeananalysis
+	url = https://github.com/cran/genmeananalysis
 [submodule "geno2proteo"]
 	path = geno2proteo
 	url = https://github.com/cran/geno2proteo
@@ -44033,6 +44051,9 @@
 [submodule "hexView"]
 	path = hexView
 	url = https://github.com/cran/hexView
+[submodule "hexamap"]
+	path = hexamap
+	url = https://github.com/cran/hexamap
 [submodule "hexbin"]
 	path = hexbin
 	url = https://github.com/cran/hexbin
@@ -48341,6 +48362,9 @@
 [submodule "levelSets"]
 	path = levelSets
 	url = https://github.com/cran/levelSets
+[submodule "leveyjennings"]
+	path = leveyjennings
+	url = https://github.com/cran/leveyjennings
 [submodule "levitate"]
 	path = levitate
 	url = https://github.com/cran/levitate
