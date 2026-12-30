@@ -31496,6 +31496,9 @@
 [submodule "cptcity"]
 	path = cptcity
 	url = https://github.com/cran/cptcity
+[submodule "cpv2017"]
+	path = cpv2017
+	url = https://github.com/cran/cpv2017
 [submodule "cqrReg"]
 	path = cqrReg
 	url = https://github.com/cran/cqrReg
