@@ -4100,6 +4100,9 @@
 [submodule "CoxRMSTSimpson"]
 	path = CoxRMSTSimpson
 	url = https://github.com/cran/CoxRMSTSimpson
+[submodule "CoxRTL"]
+	path = CoxRTL
+	url = https://github.com/cran/CoxRTL
 [submodule "Coxmos"]
 	path = Coxmos
 	url = https://github.com/cran/Coxmos
@@ -44447,6 +44450,9 @@
 [submodule "hover"]
 	path = hover
 	url = https://github.com/cran/hover
+[submodule "hovercraft"]
+	path = hovercraft
+	url = https://github.com/cran/hovercraft
 [submodule "howManyImputations"]
 	path = howManyImputations
 	url = https://github.com/cran/howManyImputations
@@ -47693,6 +47699,9 @@
 [submodule "kvr2"]
 	path = kvr2
 	url = https://github.com/cran/kvr2
+[submodule "kyma"]
+	path = kyma
+	url = https://github.com/cran/kyma
 [submodule "kyotil"]
 	path = kyotil
 	url = https://github.com/cran/kyotil
@@ -75548,6 +75557,9 @@
 [submodule "tseffects"]
 	path = tseffects
 	url = https://github.com/cran/tseffects
+[submodule "tsengine"]
+	path = tsengine
+	url = https://github.com/cran/tsengine
 [submodule "tsensembler"]
 	path = tsensembler
 	url = https://github.com/cran/tsensembler
