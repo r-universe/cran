@@ -20870,9 +20870,6 @@
 [submodule "TREDesigns"]
 	path = TREDesigns
 	url = https://github.com/cran/TREDesigns
-[submodule "TRES"]
-	path = TRES
-	url = https://github.com/cran/TRES
 [submodule "TRSbook"]
 	path = TRSbook
 	url = https://github.com/cran/TRSbook
@@ -21128,9 +21125,6 @@
 [submodule "TemporalModelR"]
 	path = TemporalModelR
 	url = https://github.com/cran/TemporalModelR
-[submodule "TensorClustering"]
-	path = TensorClustering
-	url = https://github.com/cran/TensorClustering
 [submodule "TensorMCMC"]
 	path = TensorMCMC
 	url = https://github.com/cran/TensorMCMC
@@ -70718,9 +70712,6 @@
 [submodule "spind"]
 	path = spind
 	url = https://github.com/cran/spind
-[submodule "spinebil"]
-	path = spinebil
-	url = https://github.com/cran/spinebil
 [submodule "spinifex"]
 	path = spinifex
 	url = https://github.com/cran/spinifex
