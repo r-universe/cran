@@ -25172,9 +25172,6 @@
 [submodule "baggingbwsel"]
 	path = baggingbwsel
 	url = https://github.com/cran/baggingbwsel
-[submodule "baggr"]
-	path = baggr
-	url = https://github.com/cran/baggr
 [submodule "baguette"]
 	path = baguette
 	url = https://github.com/cran/baguette
@@ -40883,9 +40880,6 @@
 [submodule "geosptdb"]
 	path = geosptdb
 	url = https://github.com/cran/geosptdb
-[submodule "geostan"]
-	path = geostan
-	url = https://github.com/cran/geostan
 [submodule "geostats"]
 	path = geostats
 	url = https://github.com/cran/geostats
