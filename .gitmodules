@@ -3908,9 +3908,6 @@
 [submodule "ConnMatTools"]
 	path = ConnMatTools
 	url = https://github.com/cran/ConnMatTools
-[submodule "ConnectednessApproach"]
-	path = ConnectednessApproach
-	url = https://github.com/cran/ConnectednessApproach
 [submodule "Connection"]
 	path = Connection
 	url = https://github.com/cran/Connection
@@ -5042,6 +5039,9 @@
 [submodule "DelayedEffect.Design"]
 	path = DelayedEffect.Design
 	url = https://github.com/cran/DelayedEffect.Design
+[submodule "DelphiR"]
+	path = DelphiR
+	url = https://github.com/cran/DelphiR
 [submodule "Delta"]
 	path = Delta
 	url = https://github.com/cran/Delta
@@ -28211,6 +28211,9 @@
 [submodule "catmaply"]
 	path = catmaply
 	url = https://github.com/cran/catmaply
+[submodule "catmech"]
+	path = catmech
+	url = https://github.com/cran/catmech
 [submodule "catmodeling"]
 	path = catmodeling
 	url = https://github.com/cran/catmodeling
@@ -49349,6 +49352,9 @@
 [submodule "lpanda"]
 	path = lpanda
 	url = https://github.com/cran/lpanda
+[submodule "lpaport"]
+	path = lpaport
+	url = https://github.com/cran/lpaport
 [submodule "lpc"]
 	path = lpc
 	url = https://github.com/cran/lpc
@@ -58205,6 +58211,9 @@
 [submodule "pgnorm"]
 	path = pgnorm
 	url = https://github.com/cran/pgnorm
+[submodule "pgplsim"]
+	path = pgplsim
+	url = https://github.com/cran/pgplsim
 [submodule "pgraph"]
 	path = pgraph
 	url = https://github.com/cran/pgraph
