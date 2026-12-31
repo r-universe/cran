@@ -5615,6 +5615,9 @@
 [submodule "EFM"]
 	path = EFM
 	url = https://github.com/cran/EFM
+[submodule "EFMgof"]
+	path = EFMgof
+	url = https://github.com/cran/EFMgof
 [submodule "EFSATools"]
 	path = EFSATools
 	url = https://github.com/cran/EFSATools
@@ -27089,6 +27092,9 @@
 [submodule "botor"]
 	path = botor
 	url = https://github.com/cran/botor
+[submodule "boundarygap"]
+	path = boundarygap
+	url = https://github.com/cran/boundarygap
 [submodule "boundedHill"]
 	path = boundedHill
 	url = https://github.com/cran/boundedHill
@@ -62147,6 +62153,9 @@
 [submodule "radviz3d"]
 	path = radviz3d
 	url = https://github.com/cran/radviz3d
+[submodule "raefy"]
+	path = raefy
+	url = https://github.com/cran/raefy
 [submodule "raem"]
 	path = raem
 	url = https://github.com/cran/raem
@@ -62783,6 +62792,9 @@
 [submodule "rccola"]
 	path = rccola
 	url = https://github.com/cran/rccola
+[submodule "rccwbgt"]
+	path = rccwbgt
+	url = https://github.com/cran/rccwbgt
 [submodule "rcd3"]
 	path = rcd3
 	url = https://github.com/cran/rcd3
@@ -70379,6 +70391,9 @@
 [submodule "spatialkit"]
 	path = spatialkit
 	url = https://github.com/cran/spatialkit
+[submodule "spatialmcda"]
+	path = spatialmcda
+	url = https://github.com/cran/spatialmcda
 [submodule "spatialmllab"]
 	path = spatialmllab
 	url = https://github.com/cran/spatialmllab
