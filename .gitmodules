@@ -28730,6 +28730,9 @@
 [submodule "cglasso"]
 	path = cglasso
 	url = https://github.com/cran/cglasso
+[submodule "cgltf"]
+	path = cgltf
+	url = https://github.com/cran/cgltf
 [submodule "cgmanalysis"]
 	path = cgmanalysis
 	url = https://github.com/cran/cgmanalysis
@@ -63728,6 +63731,9 @@
 [submodule "renz"]
 	path = renz
 	url = https://github.com/cran/renz
+[submodule "repair"]
+	path = repair
+	url = https://github.com/cran/repair
 [submodule "repairData"]
 	path = repairData
 	url = https://github.com/cran/repairData
@@ -73991,6 +73997,9 @@
 [submodule "tidycat"]
 	path = tidycat
 	url = https://github.com/cran/tidycat
+[submodule "tidycate"]
+	path = tidycate
+	url = https://github.com/cran/tidycate
 [submodule "tidycensus"]
 	path = tidycensus
 	url = https://github.com/cran/tidycensus
