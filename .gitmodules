@@ -728,12 +728,6 @@
 [submodule "AmoudSurv"]
 	path = AmoudSurv
 	url = https://github.com/cran/AmoudSurv
-[submodule "AmpGram"]
-	path = AmpGram
-	url = https://github.com/cran/AmpGram
-[submodule "AmyloGram"]
-	path = AmyloGram
-	url = https://github.com/cran/AmyloGram
 [submodule "Anaconda"]
 	path = Anaconda
 	url = https://github.com/cran/Anaconda
@@ -3158,9 +3152,6 @@
 [submodule "CancerEvolutionVisualization"]
 	path = CancerEvolutionVisualization
 	url = https://github.com/cran/CancerEvolutionVisualization
-[submodule "CancerGram"]
-	path = CancerGram
-	url = https://github.com/cran/CancerGram
 [submodule "Canek"]
 	path = Canek
 	url = https://github.com/cran/Canek
@@ -6899,9 +6890,6 @@
 [submodule "FertNet"]
 	path = FertNet
 	url = https://github.com/cran/FertNet
-[submodule "Fgmutils"]
-	path = Fgmutils
-	url = https://github.com/cran/Fgmutils
 [submodule "FiRE"]
 	path = FiRE
 	url = https://github.com/cran/FiRE
@@ -11756,9 +11744,6 @@
 [submodule "MWright"]
 	path = MWright
 	url = https://github.com/cran/MWright
-[submodule "MXM"]
-	path = MXM
-	url = https://github.com/cran/MXM
 [submodule "MYIS"]
 	path = MYIS
 	url = https://github.com/cran/MYIS
@@ -17036,9 +17021,6 @@
 [submodule "RatingScaleReduction"]
 	path = RatingScaleReduction
 	url = https://github.com/cran/RatingScaleReduction
-[submodule "RationalExp"]
-	path = RationalExp
-	url = https://github.com/cran/RationalExp
 [submodule "Rato"]
 	path = Rato
 	url = https://github.com/cran/Rato
@@ -17540,9 +17522,6 @@
 [submodule "RegCalib"]
 	path = RegCalib
 	url = https://github.com/cran/RegCalib
-[submodule "RegCombin"]
-	path = RegCombin
-	url = https://github.com/cran/RegCombin
 [submodule "RegEnRF"]
 	path = RegEnRF
 	url = https://github.com/cran/RegEnRF
@@ -26426,9 +26405,6 @@
 [submodule "biogeom"]
 	path = biogeom
 	url = https://github.com/cran/biogeom
-[submodule "biogram"]
-	path = biogram
-	url = https://github.com/cran/biogram
 [submodule "biogrowth"]
 	path = biogrowth
 	url = https://github.com/cran/biogrowth
@@ -26666,9 +26642,6 @@
 [submodule "blindssd"]
 	path = blindssd
 	url = https://github.com/cran/blindssd
-[submodule "blink"]
-	path = blink
-	url = https://github.com/cran/blink
 [submodule "blisa"]
 	path = blisa
 	url = https://github.com/cran/blisa
@@ -33770,9 +33743,6 @@
 [submodule "diffobj"]
 	path = diffobj
 	url = https://github.com/cran/diffobj
-[submodule "diffpriv"]
-	path = diffpriv
-	url = https://github.com/cran/diffpriv
 [submodule "diffr"]
 	path = diffr
 	url = https://github.com/cran/diffr
@@ -38060,9 +38030,6 @@
 [submodule "fdp"]
 	path = fdp
 	url = https://github.com/cran/fdp
-[submodule "fdq"]
-	path = fdq
-	url = https://github.com/cran/fdq
 [submodule "fdrDiscreteNull"]
 	path = fdrDiscreteNull
 	url = https://github.com/cran/fdrDiscreteNull
@@ -47465,9 +47432,6 @@
 [submodule "klovan"]
 	path = klovan
 	url = https://github.com/cran/klovan
-[submodule "klsh"]
-	path = klsh
-	url = https://github.com/cran/klsh
 [submodule "klustR"]
 	path = klustR
 	url = https://github.com/cran/klustR
@@ -56633,9 +56597,6 @@
 [submodule "orthopolynom"]
 	path = orthopolynom
 	url = https://github.com/cran/orthopolynom
-[submodule "osDesign"]
-	path = osDesign
-	url = https://github.com/cran/osDesign
 [submodule "osbng"]
 	path = osbng
 	url = https://github.com/cran/osbng
@@ -61232,9 +61193,6 @@
 [submodule "qreport"]
 	path = qreport
 	url = https://github.com/cran/qreport
-[submodule "qrfactor"]
-	path = qrfactor
-	url = https://github.com/cran/qrfactor
 [submodule "qrjoint"]
 	path = qrjoint
 	url = https://github.com/cran/qrjoint
